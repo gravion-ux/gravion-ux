@@ -29,6 +29,28 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 - **Security tools** — the five flagship builds below: gravion-ai, wp-cve-hunter, llm-redteam-kit, mcp-shield, jwt-auditor
 - **Research** — [security-research](https://github.com/gravion-ux/security-research): sanitised disclosure write-ups
 - **Apps** — [TaskForge](https://github.com/gravion-ux/taskforge) (MERN team task manager) · [ChatSphere](https://github.com/gravion-ux/chatsphere) (real-time chat) · [ExpenseMate](https://github.com/gravion-ux/expensemate) (React Native expense tracker) — each built end-to-end: API, UI, tests, CI
+
+## FOR RECRUITERS — 30-SECOND SCAN
+
+| | |
+|---|---|
+| **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
+| **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
+| **Proof** | Upstream fix merged in xerj (#2872) · vendor-confirmed disclosures with changelog credit · 9 Red Team Leaders certifications incl. CLLMSE |
+| **Open source** | 63 projects · 61 security tools · 6,015 measured tests · every flagship: CI + CodeQL green, releases, case-study READMEs |
+| **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
+
+## REPOSITORY GUIDE — WHAT TO LOOK AT FIRST
+
+**Flagships (deep, maintained, case-studied):**
+[wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter) · [llm-redteam-kit](https://github.com/gravion-ux/llm-redteam-kit) · [mcp-shield](https://github.com/gravion-ux/mcp-shield) · [jwt-auditor](https://github.com/gravion-ux/jwt-auditor) · [gravion-ai](https://github.com/gravion-ux/gravion-ai) · [aegis](https://github.com/gravion-ux/aegis) · [TRISHUL](https://github.com/gravion-ux/TRISHUL) · [gravion-hacker](https://github.com/gravion-ux/gravion-hacker) — each has a case study, measured test outcomes, a sample report, and a one-command setup.
+
+**Maintained tools:** focused single-purpose security utilities (auditors, checkers, hunters), each with tests, CI, a release, and a README that states its scope and limitations.
+
+**Experiments:** smaller prototypes and labs kept public for transparency; labelled as experimental in their READMEs and not presented as production tools.
+
+**Evaluate my work in 5 minutes:** open any flagship → read its case study → run its one-command setup → check the sample report → look at the CI badge. Everything claimed there is reproduced by the test suite.
+
 ---
 
 ### 01 / FROM THOUGHT TO THING
