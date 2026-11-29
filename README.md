@@ -131,10 +131,10 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 | 63 | 5,284 | 03 |
 | --- | --- | --- |
-| **OPEN-SOURCE PROJECTS** — all 63 MIT licensed | **MEASURED TESTS** — across 63 repositories | **PLATFORMS** — Patchstack + HackerOne + Bugcrowd |
+| **OPEN-SOURCE PROJECTS** — all 63 MIT licensed | **MEASURED TESTS** — across 63 repositories | **PLATFORMS** — Patchstack + HackerOne + Bugcrowd + YesWeHack + Intigriti + Wordfence + Open Bug Bounty |
 - **Upstream contributor** — merged PRs into [xerj-org/xerj](https://github.com/xerj-org/xerj), open-source security tooling.
 - **Completed training** — 5 Red Team Leaders programmes listed under Courses on my LinkedIn profile: CCPP · CCEP · CHTAP · CRTOM · CTIGA. These are completed course work, not certifications — my LinkedIn certifications section is empty.
-- **Bug bounty researcher** — WordPress ecosystem; every finding lab-verified and deduped before it is reported.
+- **Bug bounty researcher** — WordPress ecosystem; every finding lab-verified and deduped before it is reported. Patchstack: 1 validated report (myCred); Booking Activities fixed a reported issue in version 1.19.9 with changelog credit to Priyanshu Kumar Thakur.
 - **Bug bounty platforms** — Patchstack, HackerOne and Bugcrowd. Leaderboard positions change and none could be verified from a public page, so no rank is published here.
 
 **CORE CRAFT**
