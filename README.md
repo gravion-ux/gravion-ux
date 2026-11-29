@@ -137,6 +137,13 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 - **Bug bounty researcher** — WordPress ecosystem; every finding lab-verified and deduped before it is reported. The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its 1.19.9 changelog for a security fix released on 27 Nov 2026.
 - **Bug bounty platforms** — Patchstack (rank #159, 3.71 XP, read 28 Nov 2026), YesWeHack (rank 9273, 99 points, 7 reports, read 27 Nov 2026), plus HackerOne and Intigriti profiles. Leaderboard positions move, so every figure is published with the date it was read.
 
+**Evidence you can re-run:**
+
+- **Web & API Security** — [APIShield OWASP API Top 10 case study](https://github.com/gravion-ux/apishield/blob/main/docs/owasp-api-case-study.md): BOLA/IDOR, broken authentication, data exposure and misconfiguration signals from a runnable attack-replay demo, locked in by tests.
+- **Offensive Security** — [responsible-disclosure case studies](https://github.com/gravion-ux/security-research): lab-verified WordPress findings, including the Booking Activities fix credited in its 1.19.9 changelog and two WebToffee-confirmed findings.
+- **AI & Agent Security** — [llm-redteam-kit reproducible benchmark](https://github.com/gravion-ux/llm-redteam-kit/blob/main/docs/benchmark.md): 26-probe OWASP LLM pack with measured offline results (57.7% pass rate) that CI re-verifies on every change.
+- **Engineering** — [rulebench measured ATT&CK coverage example](https://github.com/gravion-ux/rulebench/blob/main/docs/coverage-example.md): Sigma-rule conformance harness reporting 3/4 techniques covered (75.0%), regression-tested in CI.
+
 **CORE CRAFT**
 
 ```
