@@ -1,6 +1,6 @@
 # Portfolio Status
 
-Generated from live GitHub API data on 2026-11-29 08:48 UTC. This page is the machine-checkable companion to the profile README: repository status, test evidence, CI state, releases, licences, and last activity are read from GitHub rather than typed from memory.
+Generated from live GitHub API data on 2026-11-29 11:36 UTC. This page is the machine-checkable companion to the profile README: repository status, test evidence, CI state, releases, licences, and last activity are read from GitHub rather than typed from memory.
 
 ## How to read this page
 
@@ -8,13 +8,13 @@ Generated from live GitHub API data on 2026-11-29 08:48 UTC. This page is the ma
 - **Tests** shows the count measured by running that repository's own suite on a fresh clone of its live remote. The source string in `portfolio-repo/tools/verified-tests.json` records the exact command and the commit that was measured, and it is the only place a test count may be published from. Counts were measured between 2026-11-22 and 2026-11-29.
 - **CI** is the latest completed workflow run on the default branch at generation time. A dash means GitHub returned no completed run in the API response used for this table.
 - **Counts** use an explicit denominator: 72 public repositories = 63 open-source projects + this profile repository + the portfolio site + seven forks of other maintainers' projects. The open-source project count is the published metric; not every project is a security tool.
-- **Totals** across those 63 open-source projects: 5,307 measured tests, 5,295 passing, 12 skipped, 0 failing.
+- **Totals** across those 63 open-source projects: 6,015 measured tests, 6,003 passing, 12 skipped, 0 failing.
 
 ## Flagship evidence
 
 | Repository | Status | Verified tests | Coverage | CI | Latest release | Licence | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [gravion-ai](https://github.com/gravion-ux/gravion-ai) | Active | 1,186 measured tests — 1,181 passing, 5 skipped, 0 failing | 89.40% (CI floor 85%) | CI: success | v0.11.0 | MIT | 2026-11-29 |
+| [gravion-ai](https://github.com/gravion-ux/gravion-ai) | Active | 1,887 measured tests — 1,882 passing, 5 skipped, 0 failing | 89.40% (CI floor 85%) | CI: success | v0.11.0 | MIT | 2026-11-29 |
 | [wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter) | Active | 90 measured tests — 90 passing, 0 skipped, 0 failing | 88.76% (CI floor 85%) | CI: success | v1.0.0 | MIT | 2026-11-28 |
 | [llm-redteam-kit](https://github.com/gravion-ux/llm-redteam-kit) | Active | 46 measured tests — 46 passing, 0 skipped, 0 failing | 79.59% (CI floor 75%) | CI: success | v0.1.0 | MIT | 2026-11-28 |
 | [mcp-shield](https://github.com/gravion-ux/mcp-shield) | Active | 58 measured tests — 58 passing, 0 skipped, 0 failing | 92.51% (CI floor 90%) | CI: success | v0.1.0 | MIT | 2026-11-27 |
@@ -31,7 +31,7 @@ Generated from live GitHub API data on 2026-11-29 08:48 UTC. This page is the ma
 | [ai-model-fingerprint](https://github.com/gravion-ux/ai-model-fingerprint) | Experimental | 5 measured tests | CI: success | — | MIT | 2026-11-28 |
 | [android-emulator-lab](https://github.com/gravion-ux/android-emulator-lab) | Experimental | 23 measured tests | CI: success | — | MIT | 2026-11-28 |
 | [api-security-testing](https://github.com/gravion-ux/api-security-testing) | Experimental | 19 measured tests | CI: success | v1.0.0 | MIT | 2026-11-28 |
-| [apishield](https://github.com/gravion-ux/apishield) | Experimental | 59 measured tests | CI: success | v1.0.0 | MIT | 2026-11-29 |
+| [apishield](https://github.com/gravion-ux/apishield) | Experimental | 66 measured tests | CI: success | v1.0.0 | MIT | 2026-11-29 |
 | [catalog-forge](https://github.com/gravion-ux/catalog-forge) | Active | 156 measured tests | CI: success | v1.0.0 | MIT | 2026-11-28 |
 | [chatsphere](https://github.com/gravion-ux/chatsphere) | Active | 31 measured tests | CI: success | v1.0.0 | MIT | 2026-11-28 |
 | [cipherbench](https://github.com/gravion-ux/cipherbench) | Experimental | 29 measured tests | CI: success | v1.0.0 | MIT | 2026-11-28 |
@@ -40,7 +40,7 @@ Generated from live GitHub API data on 2026-11-29 08:48 UTC. This page is the ma
 | [expensemate](https://github.com/gravion-ux/expensemate) | Active | 32 measured tests | CI: success | v1.0.0 | MIT | 2026-11-28 |
 | [fixqueue](https://github.com/gravion-ux/fixqueue) | Experimental | 157 measured tests | CI: success | v1.0.0 | MIT | 2026-11-28 |
 | [fuzzharbor](https://github.com/gravion-ux/fuzzharbor) | Experimental | 21 measured tests | CI: success | v1.0.0 | MIT | 2026-11-28 |
-| [gravion-ai](https://github.com/gravion-ux/gravion-ai) | Active | 1,186 measured tests | CI: success | v0.11.0 | MIT | 2026-11-29 |
+| [gravion-ai](https://github.com/gravion-ux/gravion-ai) | Active | 1,887 measured tests | CI: success | v0.11.0 | MIT | 2026-11-29 |
 | [gravion-blindshield](https://github.com/gravion-ux/gravion-blindshield) | Experimental | 18 measured tests | CI: success | — | MIT | 2026-11-29 |
 | [gravion-bot](https://github.com/gravion-ux/gravion-bot) | Experimental | 8 measured tests | CI: success | — | MIT | 2026-11-27 |
 | [gravion-hacker](https://github.com/gravion-ux/gravion-hacker) | Experimental | 45 measured tests | CI: success | v1.1.0 | MIT | 2026-11-29 |
