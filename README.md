@@ -37,7 +37,7 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 | **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
 | **Proof** | Upstream fix merged in xerj (#2872) · vendor-confirmed disclosures with changelog credit · 9 Red Team Leaders certifications incl. CLLMSE |
-| **Open source** | 63 projects · 61 security tools · 6,015 measured tests · every flagship: CI + CodeQL green, releases, case-study READMEs |
+| **Open source** | 63 projects · 61 security tools · 6,015 measured tests · every flagship: CI + CodeQL + lint green, coverage gates, releases, case-study READMEs, sample outputs |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
 
 ## REPOSITORY GUIDE — WHAT TO LOOK AT FIRST
