@@ -134,7 +134,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 | **OPEN-SOURCE PROJECTS** — all 63 MIT licensed | **MEASURED TESTS** — across 63 repositories | **PLATFORMS** — Patchstack + HackerOne + YesWeHack |
 - **Upstream contributor** — merged PRs into [xerj-org/xerj](https://github.com/xerj-org/xerj), open-source security tooling.
 - **Completed training** — 5 Red Team Leaders programmes listed under Courses on my LinkedIn profile: CCPP · CCEP · CHTAP · CRTOM · CTIGA. These are completed course work, not certifications — my LinkedIn certifications section is empty.
-- **Bug bounty researcher** — WordPress ecosystem; every finding lab-verified and deduped before it is reported.
+- **Bug bounty researcher** — WordPress ecosystem; every finding lab-verified and deduped before it is reported. The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its 1.19.9 changelog for a security fix released on 27 Nov 2026.
 - **Bug bounty platforms** — Patchstack (rank #159, 3.71 XP, read 28 Nov 2026), YesWeHack (rank 9273, 99 points, 7 reports, read 27 Nov 2026), plus HackerOne and Intigriti profiles. Leaderboard positions move, so every figure is published with the date it was read.
 
 **CORE CRAFT**
