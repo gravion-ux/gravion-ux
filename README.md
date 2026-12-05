@@ -12,7 +12,7 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 
 > **Open to opportunities** — Penetration Tester / Application Security / Security Analyst roles (remote preferred, Delhi NCR) and freelance security-testing engagements: web, API, WordPress and AI-chatbot assessments. Reach me on [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) or via [Fiverr](https://www.fiverr.com/ig_priyanshu).
 
-<img src="builder-pass-v2.png" alt="BUILDER PASS — Priyanshu Kumar Thakur, @gravion-ux, Security Researcher & Exploit Developer, 63 open-source projects, 6,015 tests, Patchstack · HackerOne · YesWeHack" width="100%"/>
+<img src="builder-pass-v2.png" alt="BUILDER PASS — Priyanshu Kumar Thakur, @gravion-ux, Security Researcher & Exploit Developer, 63 open-source projects, 7,391 tests, Patchstack · HackerOne · YesWeHack" width="100%"/>
 
 ---
 
@@ -22,7 +22,7 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 
 **Strongest proof — all of it checkable:**
 - An upstream fix merged into someone else's production codebase: the IPv6 rate-limit bucketing fix in [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872)
-- 6 of 6 pull requests I have opened in other people's repositories merged — and two external contributors' PRs merged into my own tools
+- Upstream pull requests merged in other maintainers' repositories — [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872), [laaielichter/Gulliver#227](https://github.com/laaielichter/Gulliver/pull/227), [erkamyaman/rea-games#131](https://github.com/erkamyaman/rea-games/pull/131) — and external contributors' PRs reviewed and merged into my own tools (wp-cve-hunter, llm-redteam-kit)
 - Responsible disclosures, written up with scope, method, impact and remediation: [security-research](https://github.com/gravion-ux/security-research)
 
 **Three doors in:**
@@ -37,7 +37,7 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 | **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
 | **Proof** | Upstream fix merged in xerj (#2872) · vendor-confirmed disclosures with changelog credit · 9 Red Team Leaders certifications incl. CLLMSE |
-| **Open source** | 63 projects · 61 security tools · 6,015 measured tests · every flagship: CI + CodeQL + lint green, coverage gates, releases, case-study READMEs, sample outputs |
+| **Open source** | 63 projects · 61 security tools · 7,391 measured tests · every flagship: CI + CodeQL + lint green, coverage gates, releases, case-study READMEs, sample outputs |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
 
 ## REPOSITORY GUIDE — WHAT TO LOOK AT FIRST
@@ -48,6 +48,8 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 **Maintained tools:** focused single-purpose security utilities (auditors, checkers, hunters), each with tests, CI, a release, and a README that states its scope and limitations.
 
 **Experiments:** smaller prototypes and labs kept public for transparency; labelled as experimental in their READMEs and not presented as production tools.
+
+Every repository carries one of three maturity labels — **Active**, **Maintenance**, or **Experimental** — with its test evidence, CI state and latest release listed in [PORTFOLIO_STATUS.md](PORTFOLIO_STATUS.md), generated from live GitHub API data.
 
 **Evaluate my work in 5 minutes:** open any flagship → read its case study → run its one-command setup → check the sample report → look at the CI badge. Everything claimed there is reproduced by the test suite.
 
@@ -133,14 +135,14 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 ### 2. llm-redteam-kit — an OWASP LLM Top 10 probe pack that runs as a CI gate
 
 **Problem.** LLM apps regress silently: a prompt tweak or model swap reopens an injection hole and nobody notices until a user does.
-**What I built.** [llm-redteam-kit](https://github.com/gravion-ux/llm-redteam-kit) — a curated probe pack with transparent scoring that runs in CI, so a change that reopens a hole fails the build. The suite is green locally (46 tests) and the pack stays in sync with the released version.
+**What I built.** [llm-redteam-kit](https://github.com/gravion-ux/llm-redteam-kit) — a curated probe pack with transparent scoring that runs in CI, so a change that reopens a hole fails the build. The suite is green in CI (48 tests) and the pack stays in sync with the released version.
 **Outcome.** A second external contributor, Ajay (AJaysAIk), extended the pack itself: PR #6 added probes pi-007 and pi-008, reviewed and merged on 22 Nov 2026.
 
 ### 3. GRAVION AI — a modular AI platform with licensing in the core, shipped early
 
 **Problem.** Small teams shipping AI products bolt licensing and tiering on last, or never — and it shows up later as a rewrite.
 **What I built.** [gravion-ai](https://github.com/gravion-ux/gravion-ai) — a modular platform (chat, code, image, music, video) with cryptographic licensing and tiering built into the core rather than layered over it.
-**Outcome.** v0.11.0 shipped on 24 Nov 2026, a day ahead of its 25 Nov deadline, with the full suite green: 1,887 tests, 1,882 passing, 5 skipped, 0 failing.
+**Outcome.** v0.11.0 shipped on 24 Nov 2026, a day ahead of its 25 Nov deadline, with the full suite green; the current CI run measures 2,702 passing, 4 skipped, 0 failing.
 
 ### 4. Upstream fix — IPv6 rate-limit bucketing in xerj
 
@@ -151,7 +153,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 ## REAL WORK. REAL IMPACT.
 
-| 63 | 6,015 | 03 |
+| 63 | 7,391 | 03 |
 | --- | --- | --- |
 | **OPEN-SOURCE PROJECTS** — all 63 MIT licensed | **MEASURED TESTS** — across 63 repositories | **PLATFORMS** — Patchstack + HackerOne + YesWeHack |
 - **Upstream contributor** — merged PRs into [xerj-org/xerj](https://github.com/xerj-org/xerj), open-source security tooling.
@@ -181,11 +183,11 @@ Responsible reporting       █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 72 | 63 | 6,015 | 131 |
+| 72 | 63 | 7,391 | 131 |
 | --- | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **OPEN-SOURCE PROJECTS** — all MIT licensed | **MEASURED TESTS** | **MERGED PULL REQUESTS** — Pull Shark Silver |
 
-63 open-source projects, 6,015 measured tests across 63 repositories, all 63 MIT licensed. Completed training: 5 Red Team Leaders programmes listed under Courses on my LinkedIn profile (CCPP · CCEP · CHTAP · CRTOM · CTIGA) — completed course work, not certifications. Figures verified live on 29 Nov 2026.
+63 open-source projects, 7,391 measured tests across 63 repositories, all 63 MIT licensed. Completed training: 5 Red Team Leaders programmes listed under Courses on my LinkedIn profile (CCPP · CCEP · CHTAP · CRTOM · CTIGA) — completed course work, not certifications. Figures verified live on 6 Dec 2026.
 
 **Machine-checkable status:** [PORTFOLIO_STATUS.md](PORTFOLIO_STATUS.md) lists every public repository with its status label, test evidence, CI state, latest release, license, and last push, generated from GitHub API data.
 
