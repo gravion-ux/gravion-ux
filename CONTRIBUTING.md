@@ -1,69 +1,47 @@
 # Contributing to gravion-ux
 
-Thanks for your interest in contributing! gravion-ux — full-stack team task manager (MERN): JWT auth, role-based access, projects, kanban boards with drag-and-drop, tasks, comments.
+Thanks for your interest. This repository is the GitHub profile repository for
+Priyanshu Kumar Thakur (@gravion-ux): it holds the profile README, portfolio
+status, resume, and profile assets. It is not an application codebase.
 
-This document explains how to set up the project locally, run its tests, and
-submit changes that can be reviewed and merged quickly.
+## What belongs here
 
-## Getting started
+- Corrections to profile facts, links, counts, or case-study wording.
+- Improvements to the profile README layout that keep claims verifiable.
+- Fixes to broken links or outdated project references.
 
-1. Fork the repository and clone your fork:
+Project code contributions belong in the individual project repositories, where
+each repository's own contributing guide, tests, and CI apply.
 
-   ```bash
-   git clone https://github.com/<your-username>/gravion-ux.git
-   cd gravion-ux
-   ```
+## Before opening a pull request
 
-2. Set up the project:
-
-This project has separate `server/` and `client/` packages. Install both:
-
-```bash
-npm --prefix server install
-npm --prefix client install
-```
-
-3. Create a branch for your change:
-
-   ```bash
-   git checkout -b my-change
-   ```
-
-## Running the tests
-
-Run the full test suite before opening a pull request:
-
-```bash
-cd server && npm test && cd ../client && npm test
-```
-
-All tests must pass. If your change adds behaviour, add or update tests for it.
+- Keep the change focused on one correction or improvement.
+- Verify every number, link, and claim you touch against the live repository or
+  portfolio before proposing it.
+- Do not add stars, metrics, certifications, or outcomes that cannot be checked
+  from a public source.
+- Never commit secrets, tokens, passwords, private keys, or personal data.
 
 ## Pull request rules
 
-- **One change per PR.** Keep each pull request focused on a single fix,
-  feature, or improvement — small PRs get reviewed faster.
-- **Tests must pass.** Run the test suite locally and make sure it is green
-  before requesting review; CI must pass on the final commit.
-- **No secrets.** Never commit API keys, tokens, passwords, private keys, or
-  personal data — in code, tests, fixtures, or examples. Use clearly fake
-  placeholder values instead.
-- **Match the existing style.** Follow the naming, formatting, and structure
-  already used in the codebase; don't reformat unrelated code.
-- **Describe your change.** In the PR description, say what changed, why, and
-  how you tested it.
+- **One change per PR.** Small, focused PRs are reviewed faster.
+- **Describe the change.** Say what changed, why, and which live source verifies
+  it.
+- **Match the existing style.** Keep the profile concise, evidence-first, and
+  recruiter-readable.
 - **Licence.** By contributing, you agree that your contribution is provided
   under the repository's existing licence.
 
-## Reporting bugs and requesting features
+## Reporting issues
 
-Use the GitHub issue templates (Bug report / Feature request) so reports
-include the information needed to reproduce and evaluate them.
+Use GitHub issues for broken links, stale counts, or unclear profile wording.
+Include the exact line or link and the correct source.
 
 ## Reporting security vulnerabilities
 
-Please do **not** open a public issue for a security vulnerability. Follow
-the private reporting process in [SECURITY.md](SECURITY.md) instead.
+Please do **not** open a public issue for a security vulnerability in any
+project. Follow the private reporting process in [SECURITY.md](SECURITY.md)
+instead.
 
 ## Code of conduct
 
