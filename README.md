@@ -38,7 +38,7 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
 | **Proof** | Upstream fix merged in xerj (#2872) · vendor-confirmed disclosures with changelog credit · 9 Red Team Leaders certifications incl. CLLMSE |
 | **Open source** | 63 projects · 61 security tools · 7,391 measured tests · every flagship: CI + CodeQL + lint green, coverage gates, releases, case-study READMEs, sample outputs |
-| **Research volume** | 4,200+ web applications reviewed · 9,500+ WordPress plugin versions tested in local labs · 50+ verified vulnerability findings, lab-reproduced (counts recomputed from research registries, 13 Dec 2026) |
+| **Research volume** | 6,300+ web applications reviewed · 12,500+ WordPress plugin versions tested in local labs · 90+ verified vulnerability findings, lab-reproduced (counts recomputed from research registries, 14 Dec 2026) |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
 
 ## REPOSITORY GUIDE — WHAT TO LOOK AT FIRST
@@ -158,7 +158,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 | --- | --- | --- |
 | **OPEN-SOURCE PROJECTS** — all 63 MIT licensed | **MEASURED TESTS** — across 63 repositories | **PLATFORMS** — Patchstack + HackerOne + YesWeHack |
 
-| 4,200+ | 9,500+ | 50+ |
+| 6,300+ | 12,500+ | 90+ |
 | --- | --- | --- |
 | **WEB APPLICATIONS REVIEWED** — in security research | **WORDPRESS PLUGIN VERSIONS** — tested in local labs, no repeats | **VERIFIED FINDINGS** — lab-reproduced Medium/High/Critical |
 - **Upstream contributor** — merged PRs into [xerj-org/xerj](https://github.com/xerj-org/xerj), open-source security tooling.
