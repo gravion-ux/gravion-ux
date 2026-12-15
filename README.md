@@ -163,7 +163,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 | **WEB APPLICATIONS REVIEWED** — in security research | **WORDPRESS PLUGIN VERSIONS** — tested in local labs, no repeats | **VERIFIED FINDINGS** — lab-reproduced Medium/High/Critical |
 - **Upstream contributor** — merged PRs into [xerj-org/xerj](https://github.com/xerj-org/xerj), open-source security tooling.
 - **Certifications** — 9 Red Team Leaders certifications including CLLMSE, covering CCPP · CCEP · CHTAP · CRTOM · CTIGA programme areas.
-- **Bug bounty researcher** — WordPress ecosystem; every finding lab-verified and deduped before it is reported. The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its 1.19.9 changelog for a security fix released on 27 Nov 2026, and BA Book Everything credited Priyanshu Kumar Thakur by name in its [1.8.39 changelog](https://wordpress.org/plugins/ba-book-everything/#developers) for a reported security issue that allowed manual order confirmation to be skipped for orders with zero amount.
+- **Bug bounty researcher** — WordPress ecosystem; every finding lab-verified and deduped before it is reported. The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its 1.19.9 changelog for a security fix released on 27 Nov 2026, and BA Book Everything credited Priyanshu Kumar Thakur by name in its [1.8.39 changelog](https://wordpress.org/plugins/ba-book-everything/#developers) for a reported security issue that allowed manual order confirmation to be skipped for orders with zero amount. WebToffee credited Priyanshu Kumar Thakur by name for two reported security issues fixed in WP Migration Duplicator 1.6.3, XLTab confirmed and fixed a reported security issue with credit to Priyanshu Kumar Thakur, and Realtyna confirmed and fixed a reported IDOR issue in WPL Real Estate Listing 5.6.2 and paid a $20 reward for the responsible disclosure.
 - **Bug bounty platforms** — Patchstack (rank #159, 3.71 XP, read 28 Nov 2026), Events Manager Security Hunt (rank #13, 2 points, 1 confirmed Medium finding, read 30 Nov 2026), YesWeHack (rank 9273, 99 points, 7 reports, read 27 Nov 2026), plus HackerOne and Intigriti profiles. Leaderboard positions move, so every figure is published with the date it was read.
 
 **Evidence you can re-run:**
@@ -188,11 +188,11 @@ Responsible reporting       █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 79 | 63 | 7,391 | 131 |
+| 85 | 63 | 7,391 | 134 |
 | --- | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **OPEN-SOURCE PROJECTS** — all MIT licensed | **MEASURED TESTS** | **MERGED PULL REQUESTS** — Pull Shark Silver |
 
-63 open-source projects, 7,391 measured tests across 63 repositories, all 63 MIT licensed. 9 Red Team Leaders certifications including CLLMSE. Figures verified live on 6 Dec 2026; research-volume counts recomputed 13 Dec 2026.
+63 open-source projects, 7,391 measured tests across 63 repositories, all 63 MIT licensed. 9 Red Team Leaders certifications including CLLMSE. Repository and merged-pull-request counts verified live on 16 Dec 2026; measured tests from 6 Dec 2026; research-volume counts recomputed 14 Dec 2026.
 
 **Machine-checkable status:** [PORTFOLIO_STATUS.md](PORTFOLIO_STATUS.md) lists every public repository with its status label, test evidence, CI state, latest release, license, and last push, generated from GitHub API data.
 
