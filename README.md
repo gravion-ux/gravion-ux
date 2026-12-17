@@ -8,7 +8,7 @@
 
 Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access control, business logic — and AI/LLM red teaming. Every finding is proved in the lab and reported responsibly, with proof.
 
-**Checkable results:** 11 vendor changelog credits naming Priyanshu Kumar Thakur for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--11-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 135 merged pull requests · 66 authored open-source repositories, all MIT licensed (counts verified live, 17 Dec 2026).
+**Checkable results:** 13 vendor changelog credits naming Priyanshu Kumar Thakur for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--13-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 135 merged pull requests · 66 authored open-source repositories, all MIT licensed (counts verified live, 17 Dec 2026).
 
 🌐 [Portfolio](https://gravion-ux.github.io/portfolio/) · 📄 [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) · 🛠️ [Fiverr](https://www.fiverr.com/ig_priyanshu) · ⭐ [GitHub Sponsors](https://github.com/sponsors/gravion-ux)
 
@@ -38,7 +38,7 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 |---|---|
 | **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
-| **Proof** | 11 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 135 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
+| **Proof** | 13 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 135 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
 | **Open source** | 74 public repositories (66 authored, all MIT licensed; 8 forks) · 8,077 measured tests (6 Dec 2026) · every flagship: CI green, demo output, one-command try |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
 
@@ -157,12 +157,12 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 ## REAL WORK. REAL IMPACT.
 
-| 74 | 11 | 135 |
+| 74 | 13 | 135 |
 | --- | --- | --- |
 | **AUTHORED OPEN-SOURCE REPOSITORIES** — all MIT licensed | **VENDOR CHANGELOG CREDITS** — each linked below | **MERGED PULL REQUESTS** — Pull Shark Silver |
 - **Upstream contributor** — merged PRs into [xerj-org/xerj](https://github.com/xerj-org/xerj), open-source security tooling.
 - **Certifications** — 9 Red Team Leaders certifications including CLLMSE, covering CCPP · CCEP · CHTAP · CRTOM · CTIGA programme areas.
-### Vendor credits — 11 changelog credits
+### Vendor credits — 13 changelog credits
 
 Each credit below names Priyanshu Kumar Thakur in the vendor's own changelog or release notes — click and check:
 
@@ -177,8 +177,10 @@ Each credit below names Priyanshu Kumar Thakur in the vendor's own changelog or 
 9. [WPC Smart Wishlist 6.3.1 (WPClever)](https://wordpress.org/plugins/woo-smart-wishlist/#developers) — unauthenticated legacy guest wishlist takeover, fixed 16 Dec 2026
 10. [cf7-multi-step 2.9.3 (YayCommerce)](https://wordpress.org/plugins/cf7-multi-step/#developers) — changing/deleting other visitors' saved steps
 11. [Mass Email To Users 1.2.1 (i13 Web Solution)](https://wordpress.org/plugins/mass-email-to-users/#developers) — reported security issue
+12. [File Upload 5.3.6 (Iptanus)](https://wordpress.org/plugins/wp-file-upload/#developers) — upload notification email exposed FTP credentials in the file path
+13. [RioVizual 3.1.1 (WPRio)](https://wordpress.org/plugins/riovizual/#developers) — authenticated (Contributor+) stored SSRF via admin preview
 
-- **Bug bounty researcher** — WordPress ecosystem; every finding lab-verified and deduped before it is reported. The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its [1.19.9 changelog](https://wordpress.org/plugins/booking-activities/#developers) for a security fix released on 27 Nov 2026, and BA Book Everything credited Priyanshu Kumar Thakur by name in its [1.8.39 changelog](https://wordpress.org/plugins/ba-book-everything/#developers) for a reported security issue that allowed manual order confirmation to be skipped for orders with zero amount. WebToffee credited Priyanshu Kumar Thakur by name for two reported security issues fixed in [WP Migration Duplicator 1.6.3](https://wordpress.org/plugins/wp-migration-duplicator/#developers), [XLTab](https://wordpress.org/plugins/xl-tab/#developers) confirmed and fixed a reported security issue with credit to Priyanshu Kumar Thakur, and Realtyna confirmed and fixed a reported IDOR issue in [WPL Real Estate Listing 5.6.2](https://wordpress.org/plugins/real-estate-listing-realtyna-wpl/#developers) and paid a $20 reward for the responsible disclosure. ElementsKit credited Priyanshu Kumar Thakur by name in its [4.5.0 changelog](https://wordpress.org/plugins/elementskit-lite/#developers) for a reported Mega Menu content-disclosure security issue fixed on 13 Dec 2026. WPFactory credited Priyanshu Kumar Thakur by name in the [Amount Left for Free Shipping for WooCommerce 3.0.2 changelog](https://wordpress.org/plugins/amount-left-free-shipping-woocommerce/#developers) for the responsible security disclosure behind the live-refresh request-validation fix released on 15 Dec 2026. WP Sunshine credited Priyanshu Kumar Thakur by name in the [Confetti 2.0.4 changelog](https://wordpress.org/plugins/confetti/#developers) for a reported missing-authorization/CSRF security issue fixed in Dec 2026. WPClever credited Priyanshu Kumar Thakur by name in the [WPC Smart Wishlist 6.3.1 changelog](https://wordpress.org/plugins/woo-smart-wishlist/#developers) for the reported unauthenticated legacy guest wishlist takeover issue fixed on 16 Dec 2026. YayCommerce credited Priyanshu Kumar Thakur in the [cf7-multi-step 2.9.3 changelog](https://wordpress.org/plugins/cf7-multi-step/#developers) for responsibly reporting the security issue that allowed changing or deleting other visitors' saved steps. i13 Web Solution credited Priyanshu Kumar Thakur by name in the [Mass Email To Users 1.2.1 changelog](https://wordpress.org/plugins/mass-email-to-users/#developers) for a reported security issue.
+- **Bug bounty researcher** — WordPress ecosystem; every finding lab-verified and deduped before it is reported. The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its [1.19.9 changelog](https://wordpress.org/plugins/booking-activities/#developers) for a security fix released on 27 Nov 2026, and BA Book Everything credited Priyanshu Kumar Thakur by name in its [1.8.39 changelog](https://wordpress.org/plugins/ba-book-everything/#developers) for a reported security issue that allowed manual order confirmation to be skipped for orders with zero amount. WebToffee credited Priyanshu Kumar Thakur by name for two reported security issues fixed in [WP Migration Duplicator 1.6.3](https://wordpress.org/plugins/wp-migration-duplicator/#developers), [XLTab](https://wordpress.org/plugins/xl-tab/#developers) confirmed and fixed a reported security issue with credit to Priyanshu Kumar Thakur, and Realtyna confirmed and fixed a reported IDOR issue in [WPL Real Estate Listing 5.6.2](https://wordpress.org/plugins/real-estate-listing-realtyna-wpl/#developers) and paid a $20 reward for the responsible disclosure. ElementsKit credited Priyanshu Kumar Thakur by name in its [4.5.0 changelog](https://wordpress.org/plugins/elementskit-lite/#developers) for a reported Mega Menu content-disclosure security issue fixed on 13 Dec 2026. WPFactory credited Priyanshu Kumar Thakur by name in the [Amount Left for Free Shipping for WooCommerce 3.0.2 changelog](https://wordpress.org/plugins/amount-left-free-shipping-woocommerce/#developers) for the responsible security disclosure behind the live-refresh request-validation fix released on 15 Dec 2026. WP Sunshine credited Priyanshu Kumar Thakur by name in the [Confetti 2.0.4 changelog](https://wordpress.org/plugins/confetti/#developers) for a reported missing-authorization/CSRF security issue fixed in Dec 2026. WPClever credited Priyanshu Kumar Thakur by name in the [WPC Smart Wishlist 6.3.1 changelog](https://wordpress.org/plugins/woo-smart-wishlist/#developers) for the reported unauthenticated legacy guest wishlist takeover issue fixed on 16 Dec 2026. YayCommerce credited Priyanshu Kumar Thakur in the [cf7-multi-step 2.9.3 changelog](https://wordpress.org/plugins/cf7-multi-step/#developers) for responsibly reporting the security issue that allowed changing or deleting other visitors' saved steps. i13 Web Solution credited Priyanshu Kumar Thakur by name in the [Mass Email To Users 1.2.1 changelog](https://wordpress.org/plugins/mass-email-to-users/#developers) for a reported security issue. Iptanus credited Priyanshu Kumar Thakur by name in the [File Upload 5.3.6 changelog](https://wordpress.org/plugins/wp-file-upload/#developers) for a reported security issue where the upload notification email exposed FTP credentials in the file path. WPRio credited Priyanshu Kumar Thakur by name in the [RioVizual 3.1.1 changelog](https://wordpress.org/plugins/riovizual/#developers) for a reported authenticated (Contributor+) stored SSRF issue via the admin preview.
 - **Bug bounty platforms** — Patchstack (rank #159, 3.71 XP, read 28 Nov 2026), Events Manager Security Hunt (rank #13, 2 points, 1 confirmed Medium finding, read 30 Nov 2026), YesWeHack (rank 9273, 99 points, 7 reports, read 27 Nov 2026), plus HackerOne and Intigriti profiles. Leaderboard positions move, so every figure is published with the date it was read.
 
 **Evidence you can re-run:**
@@ -203,7 +205,7 @@ Responsible reporting       █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 74 | 66 | 11 | 135 |
+| 74 | 66 | 13 | 135 |
 | --- | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **AUTHORED, ALL MIT LICENSED** | **VENDOR CHANGELOG CREDITS** | **MERGED PULL REQUESTS** — Pull Shark Silver |
 
