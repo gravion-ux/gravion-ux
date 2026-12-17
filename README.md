@@ -12,7 +12,7 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 
 > **Open to opportunities** — Penetration Tester / Application Security / Security Analyst roles (remote preferred, Delhi NCR) and freelance security-testing engagements: web, API, WordPress and AI-chatbot assessments. Reach me on [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) or via [Fiverr](https://www.fiverr.com/ig_priyanshu).
 
-<img src="builder-pass-v2.png" alt="BUILDER PASS — Priyanshu Kumar Thakur, @gravion-ux, Security Researcher & Exploit Developer, 63 open-source projects, 7,391 tests, Patchstack · HackerOne · YesWeHack" width="100%"/>
+<img src="builder-pass-v2.png" alt="BUILDER PASS — Priyanshu Kumar Thakur, @gravion-ux, Security Researcher & Exploit Developer, 64 open-source projects, 8,077 tests, Patchstack · HackerOne · YesWeHack" width="100%"/>
 
 ---
 
@@ -37,7 +37,7 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 | **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
 | **Proof** | Upstream fix merged in xerj (#2872) · vendor-confirmed disclosures with changelog credit · 9 Red Team Leaders certifications incl. CLLMSE |
-| **Open source** | 63 projects · 61 security tools · 7,391 measured tests · every flagship: CI + CodeQL + lint green, coverage gates, releases, case-study READMEs, sample outputs |
+| **Open source** | 64 projects · 62 security tools · 8,077 measured tests · every flagship: CI + CodeQL + lint green, coverage gates, releases, case-study READMEs, sample outputs |
 | **Research volume** | 6,300+ web applications reviewed · 12,500+ WordPress plugin versions tested in local labs · 90+ verified vulnerability findings, lab-reproduced (counts recomputed from research registries, 14 Dec 2026) |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
 
@@ -154,9 +154,9 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 ## REAL WORK. REAL IMPACT.
 
-| 63 | 7,391 | 03 |
+| 64 | 8,077 | 03 |
 | --- | --- | --- |
-| **OPEN-SOURCE PROJECTS** — all 63 MIT licensed | **MEASURED TESTS** — across 63 repositories | **PLATFORMS** — Patchstack + HackerOne + YesWeHack |
+| **OPEN-SOURCE PROJECTS** — all 64 MIT licensed | **MEASURED TESTS** — across 64 repositories | **PLATFORMS** — Patchstack + HackerOne + YesWeHack |
 
 | 6,300+ | 12,500+ | 90+ |
 | --- | --- | --- |
@@ -188,11 +188,11 @@ Responsible reporting       █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 87 | 63 | 7,391 | 134 |
+| 91 | 64 | 8,077 | 135 |
 | --- | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **OPEN-SOURCE PROJECTS** — all MIT licensed | **MEASURED TESTS** | **MERGED PULL REQUESTS** — Pull Shark Silver |
 
-63 open-source projects, 7,391 measured tests across 63 repositories, all 63 MIT licensed. 9 Red Team Leaders certifications including CLLMSE. Repository and merged-pull-request counts verified live on 17 Dec 2026; measured tests from 6 Dec 2026; research-volume counts recomputed 14 Dec 2026.
+64 open-source projects, 8,077 measured tests across 64 repositories, all 64 MIT licensed. 9 Red Team Leaders certifications including CLLMSE. Repository and merged-pull-request counts verified live on 17 Dec 2026; measured tests from 6 Dec 2026, plus pycspcage's 686 tests run locally on 17 Dec 2026; research-volume counts recomputed 14 Dec 2026.
 
 **Machine-checkable status:** [PORTFOLIO_STATUS.md](PORTFOLIO_STATUS.md) lists every public repository with its status label, test evidence, CI state, latest release, license, and last push, generated from GitHub API data.
 
@@ -208,7 +208,7 @@ Responsible reporting       █████████████████�
 
 ## 04 / SUPPORT THE BUILD
 
-63 open-source projects — all 63 MIT licensed, 63 with their own measured test suite. If one saved you time in your own lab, a contribution keeps the suites green and the releases coming. Sponsors also keep the work independent: see the [support page on my portfolio](https://gravion-ux.github.io/portfolio/support.html) for other ways to contribute.
+64 open-source projects — all 64 MIT licensed, 64 with their own measured test suite. If one saved you time in your own lab, a contribution keeps the suites green and the releases coming. Sponsors also keep the work independent: see the [support page on my portfolio](https://gravion-ux.github.io/portfolio/support.html) for other ways to contribute.
 Monthly tiers from $5, one-time tiers from $25 — the full tier list lives on the [Sponsors page](https://github.com/sponsors/gravion-ux).
 
 ⭐ [Sponsor the build on GitHub](https://github.com/sponsors/gravion-ux)
