@@ -146,7 +146,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 **Problem.** Small teams shipping AI products bolt licensing and tiering on last, or never — and it shows up later as a rewrite.
 **What I built.** [gravion-ai](https://github.com/gravion-ux/gravion-ai) — a modular platform (chat, code, image, music, video) with cryptographic licensing and tiering built into the core rather than layered over it.
-**Outcome.** v0.11.0 shipped on 24 Nov 2026, a day ahead of its 25 Nov deadline, with the full suite green; the current CI run measures 2,702 passing, 4 skipped, 0 failing.
+**Outcome.** v0.11.0 shipped on 24 Nov 2026, a day ahead of its 25 Nov deadline, with the full suite green; the repository's verified count is 3,031 tests (9 Dec 2026), CI green.
 
 ### 4. Upstream fix — IPv6 rate-limit bucketing in xerj
 
