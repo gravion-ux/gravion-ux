@@ -8,11 +8,13 @@
 
 Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access control, business logic — and AI/LLM red teaming. Every finding is proved in the lab and reported responsibly, with proof.
 
+**Checkable results:** 11 vendor changelog credits naming Priyanshu Kumar Thakur for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--11-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 135 merged pull requests · 74 authored open-source repositories, all MIT licensed (counts verified live, 17 Dec 2026).
+
 🌐 [Portfolio](https://gravion-ux.github.io/portfolio/) · 📄 [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) · 🛠️ [Fiverr](https://www.fiverr.com/ig_priyanshu) · ⭐ [GitHub Sponsors](https://github.com/sponsors/gravion-ux)
 
 > **Open to opportunities** — Penetration Tester / Application Security / Security Analyst roles (remote preferred, Delhi NCR) and freelance security-testing engagements: web, API, WordPress and AI-chatbot assessments. Reach me on [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) or via [Fiverr](https://www.fiverr.com/ig_priyanshu).
 
-<img src="builder-pass-v2.png" alt="BUILDER PASS — Priyanshu Kumar Thakur, @gravion-ux, Security Researcher & Exploit Developer, 64 open-source projects, 8,077 tests, Patchstack · HackerOne · YesWeHack" width="100%"/>
+<img src="builder-pass-v2.png" alt="BUILDER PASS — Priyanshu Kumar Thakur, @gravion-ux, Security Researcher & Exploit Developer" width="100%"/>
 
 ---
 
@@ -26,7 +28,7 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 - Responsible disclosures, written up with scope, method, impact and remediation: [security-research](https://github.com/gravion-ux/security-research)
 
 **Three doors in:**
-- **Security tools** — the five flagship builds below: gravion-ai, wp-cve-hunter, llm-redteam-kit, mcp-shield, jwt-auditor
+- **Security tools** — the flagship builds below, led by [kerberos-delegation-chain-analyzer](https://github.com/gravion-ux/kerberos-delegation-chain-analyzer): kerberos-delegation-chain-analyzer, iamosiac, llm-redteam-kit, mcp-shield, jwt-auditor, wp-cve-hunter, gravion-ai
 - **Research** — [security-research](https://github.com/gravion-ux/security-research): sanitised disclosure write-ups
 - **Apps** — [TaskForge](https://github.com/gravion-ux/taskforge) (MERN team task manager) · [ChatSphere](https://github.com/gravion-ux/chatsphere) (real-time chat) · [ExpenseMate](https://github.com/gravion-ux/expensemate) (React Native expense tracker) — each built end-to-end: API, UI, tests, CI
 
@@ -36,15 +38,14 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 |---|---|
 | **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
-| **Proof** | Upstream fix merged in xerj (#2872) · vendor-confirmed disclosures with changelog credit · 9 Red Team Leaders certifications incl. CLLMSE |
-| **Open source** | 64 projects · 62 security tools · 8,077 measured tests · every flagship: CI + CodeQL + lint green, coverage gates, releases, case-study READMEs, sample outputs |
-| **Research volume** | 6,300+ web applications reviewed · 12,500+ WordPress plugin versions tested in local labs · 90+ verified vulnerability findings, lab-reproduced (counts recomputed from research registries, 14 Dec 2026) |
+| **Proof** | 11 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 135 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
+| **Open source** | 82 public repositories (74 authored, all MIT licensed; 8 forks) · 8,077 measured tests (6 Dec 2026) · every flagship: CI green, demo output, one-command try |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
 
 ## REPOSITORY GUIDE — WHAT TO LOOK AT FIRST
 
 **Flagships (deep, maintained, case-studied):**
-[wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter) · [llm-redteam-kit](https://github.com/gravion-ux/llm-redteam-kit) · [mcp-shield](https://github.com/gravion-ux/mcp-shield) · [jwt-auditor](https://github.com/gravion-ux/jwt-auditor) · [gravion-ai](https://github.com/gravion-ux/gravion-ai) · [aegis](https://github.com/gravion-ux/aegis) · [TRISHUL](https://github.com/gravion-ux/TRISHUL) · [gravion-hacker](https://github.com/gravion-ux/gravion-hacker) — each has a case study, measured test outcomes, a sample report, and a one-command setup.
+[kerberos-delegation-chain-analyzer](https://github.com/gravion-ux/kerberos-delegation-chain-analyzer) · [iamosiac](https://github.com/gravion-ux/iamosiac) · [wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter) · [llm-redteam-kit](https://github.com/gravion-ux/llm-redteam-kit) · [mcp-shield](https://github.com/gravion-ux/mcp-shield) · [jwt-auditor](https://github.com/gravion-ux/jwt-auditor) · [gravion-ai](https://github.com/gravion-ux/gravion-ai) · [aegis](https://github.com/gravion-ux/aegis) · [TRISHUL](https://github.com/gravion-ux/TRISHUL) · [gravion-hacker](https://github.com/gravion-ux/gravion-hacker) — each has a case study, measured test outcomes, a sample report, and a one-command setup.
 
 **Maintained tools:** focused single-purpose security utilities (auditors, checkers, hunters), each with tests, CI, a release, and a README that states its scope and limitations.
 
@@ -109,10 +110,12 @@ scope → read → test → report
 
 ## FLAGSHIP WORK
 
-Five flagship builds carry the portfolio. Each one exists because a real assessment kept hitting the same problem.
+These flagship builds carry the portfolio. Each one exists because a real assessment kept hitting the same problem. Every one ships with CI, a demo of real output, and a one-command try.
 
 | Project | The problem it solves |
 | --- | --- |
+| [kerberos-delegation-chain-analyzer](https://github.com/gravion-ux/kerberos-delegation-chain-analyzer) | AD delegation settings look harmless one by one and chain into Domain Admin together — this finds every unconstrained / S4U / RBCD chain offline and computes the exact minimum set of fixes that breaks them all (bundled sample: 7 chains, 2 fixes). |
+| [iamosiac](https://github.com/gravion-ux/iamosiac) | Cloud IAM policies hide who can actually reach what — offline policy review that maps permission relationships across AWS IAM and Azure RBAC before an attacker walks them. |
 | [llm-redteam-kit](https://github.com/gravion-ux/llm-redteam-kit) | LLM regressions ship silently — this runs an OWASP LLM Top 10 probe pack as a CI gate, so a prompt or model change that reopens an injection hole fails the build instead of reaching users. |
 | [mcp-shield](https://github.com/gravion-ux/mcp-shield) | Agent setups trust MCP servers blindly — this audits their configuration and tool definitions first, catching poisoned tool descriptions, hidden instructions and over-broad access before the server ever runs. |
 | [jwt-auditor](https://github.com/gravion-ux/jwt-auditor) | The JWT flaws behind real account takeovers — `alg=none`, weak secrets, key-injection headers — checked fully offline, with a scored report a team can act on. |
@@ -154,15 +157,27 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 ## REAL WORK. REAL IMPACT.
 
-| 64 | 8,077 | 03 |
+| 74 | 11 | 135 |
 | --- | --- | --- |
-| **OPEN-SOURCE PROJECTS** — all 64 MIT licensed | **MEASURED TESTS** — across 64 repositories | **PLATFORMS** — Patchstack + HackerOne + YesWeHack |
-
-| 6,300+ | 12,500+ | 90+ |
-| --- | --- | --- |
-| **WEB APPLICATIONS REVIEWED** — in security research | **WORDPRESS PLUGIN VERSIONS** — tested in local labs, no repeats | **VERIFIED FINDINGS** — lab-reproduced Medium/High/Critical |
+| **AUTHORED OPEN-SOURCE REPOSITORIES** — all MIT licensed | **VENDOR CHANGELOG CREDITS** — each linked below | **MERGED PULL REQUESTS** — Pull Shark Silver |
 - **Upstream contributor** — merged PRs into [xerj-org/xerj](https://github.com/xerj-org/xerj), open-source security tooling.
 - **Certifications** — 9 Red Team Leaders certifications including CLLMSE, covering CCPP · CCEP · CHTAP · CRTOM · CTIGA programme areas.
+### Vendor credits — 11 changelog credits
+
+Each credit below names Priyanshu Kumar Thakur in the vendor's own changelog or release notes — click and check:
+
+1. [Booking Activities 1.19.9](https://wordpress.org/plugins/booking-activities/#developers) — security fix, 27 Nov 2026
+2. [BA Book Everything 1.8.39](https://wordpress.org/plugins/ba-book-everything/#developers) — zero-amount orders could skip manual confirmation
+3. [WP Migration Duplicator 1.6.3 (WebToffee)](https://wordpress.org/plugins/wp-migration-duplicator/#developers) — two reported security issues
+4. [XLTab](https://wordpress.org/plugins/xl-tab/#developers) — reported security issue confirmed and fixed with credit
+5. [WPL Real Estate Listing 5.6.2 (Realtyna)](https://wordpress.org/plugins/real-estate-listing-realtyna-wpl/#developers) — IDOR confirmed and fixed; $20 reward paid
+6. [ElementsKit 4.5.0](https://wordpress.org/plugins/elementskit-lite/#developers) — Mega Menu content disclosure, fixed 13 Dec 2026
+7. [Amount Left for Free Shipping 3.0.2 (WPFactory)](https://wordpress.org/plugins/amount-left-free-shipping-woocommerce/#developers) — live-refresh request validation, 15 Dec 2026
+8. [Confetti 2.0.4 (WP Sunshine)](https://wordpress.org/plugins/confetti/#developers) — missing authorization / CSRF
+9. [WPC Smart Wishlist 6.3.1 (WPClever)](https://wordpress.org/plugins/woo-smart-wishlist/#developers) — unauthenticated legacy guest wishlist takeover, fixed 16 Dec 2026
+10. [cf7-multi-step 2.9.3 (YayCommerce)](https://wordpress.org/plugins/cf7-multi-step/#developers) — changing/deleting other visitors' saved steps
+11. [Mass Email To Users 1.2.1 (i13 Web Solution)](https://wordpress.org/plugins/mass-email-to-users/#developers) — reported security issue
+
 - **Bug bounty researcher** — WordPress ecosystem; every finding lab-verified and deduped before it is reported. The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its [1.19.9 changelog](https://wordpress.org/plugins/booking-activities/#developers) for a security fix released on 27 Nov 2026, and BA Book Everything credited Priyanshu Kumar Thakur by name in its [1.8.39 changelog](https://wordpress.org/plugins/ba-book-everything/#developers) for a reported security issue that allowed manual order confirmation to be skipped for orders with zero amount. WebToffee credited Priyanshu Kumar Thakur by name for two reported security issues fixed in [WP Migration Duplicator 1.6.3](https://wordpress.org/plugins/wp-migration-duplicator/#developers), [XLTab](https://wordpress.org/plugins/xl-tab/#developers) confirmed and fixed a reported security issue with credit to Priyanshu Kumar Thakur, and Realtyna confirmed and fixed a reported IDOR issue in [WPL Real Estate Listing 5.6.2](https://wordpress.org/plugins/real-estate-listing-realtyna-wpl/#developers) and paid a $20 reward for the responsible disclosure. ElementsKit credited Priyanshu Kumar Thakur by name in its [4.5.0 changelog](https://wordpress.org/plugins/elementskit-lite/#developers) for a reported Mega Menu content-disclosure security issue fixed on 13 Dec 2026. WPFactory credited Priyanshu Kumar Thakur by name in the [Amount Left for Free Shipping for WooCommerce 3.0.2 changelog](https://wordpress.org/plugins/amount-left-free-shipping-woocommerce/#developers) for the responsible security disclosure behind the live-refresh request-validation fix released on 15 Dec 2026. WP Sunshine credited Priyanshu Kumar Thakur by name in the [Confetti 2.0.4 changelog](https://wordpress.org/plugins/confetti/#developers) for a reported missing-authorization/CSRF security issue fixed in Dec 2026. WPClever credited Priyanshu Kumar Thakur by name in the [WPC Smart Wishlist 6.3.1 changelog](https://wordpress.org/plugins/woo-smart-wishlist/#developers) for the reported unauthenticated legacy guest wishlist takeover issue fixed on 16 Dec 2026. YayCommerce credited Priyanshu Kumar Thakur in the [cf7-multi-step 2.9.3 changelog](https://wordpress.org/plugins/cf7-multi-step/#developers) for responsibly reporting the security issue that allowed changing or deleting other visitors' saved steps. i13 Web Solution credited Priyanshu Kumar Thakur by name in the [Mass Email To Users 1.2.1 changelog](https://wordpress.org/plugins/mass-email-to-users/#developers) for a reported security issue.
 - **Bug bounty platforms** — Patchstack (rank #159, 3.71 XP, read 28 Nov 2026), Events Manager Security Hunt (rank #13, 2 points, 1 confirmed Medium finding, read 30 Nov 2026), YesWeHack (rank 9273, 99 points, 7 reports, read 27 Nov 2026), plus HackerOne and Intigriti profiles. Leaderboard positions move, so every figure is published with the date it was read.
 
@@ -188,11 +203,11 @@ Responsible reporting       █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 91 | 64 | 8,077 | 135 |
+| 82 | 74 | 11 | 135 |
 | --- | --- | --- | --- |
-| **PUBLIC REPOSITORIES** | **OPEN-SOURCE PROJECTS** — all MIT licensed | **MEASURED TESTS** | **MERGED PULL REQUESTS** — Pull Shark Silver |
+| **PUBLIC REPOSITORIES** | **AUTHORED, ALL MIT LICENSED** | **VENDOR CHANGELOG CREDITS** | **MERGED PULL REQUESTS** — Pull Shark Silver |
 
-64 open-source projects, 8,077 measured tests across 64 repositories, all 64 MIT licensed. 9 Red Team Leaders certifications including CLLMSE. Repository and merged-pull-request counts verified live on 17 Dec 2026; measured tests from 6 Dec 2026, plus pycspcage's 686 tests run locally on 17 Dec 2026; research-volume counts recomputed 14 Dec 2026.
+82 public repositories: 74 authored (all MIT licensed) and 8 forks. 8,077 measured tests (6 Dec 2026). 9 Red Team Leaders certifications including CLLMSE. Repository, license and merged-pull-request counts verified live via the GitHub API on 17 Dec 2026.
 
 **Machine-checkable status:** [PORTFOLIO_STATUS.md](PORTFOLIO_STATUS.md) lists every public repository with its status label, test evidence, CI state, latest release, license, and last push, generated from GitHub API data.
 
@@ -208,7 +223,7 @@ Responsible reporting       █████████████████�
 
 ## 04 / SUPPORT THE BUILD
 
-64 open-source projects — all 64 MIT licensed, 64 with their own measured test suite. If one saved you time in your own lab, a contribution keeps the suites green and the releases coming. Sponsors also keep the work independent: see the [support page on my portfolio](https://gravion-ux.github.io/portfolio/support.html) for other ways to contribute.
+74 authored open-source repositories — all MIT licensed, flagships with measured test suites and green CI. If one saved you time in your own lab, a contribution keeps the suites green and the releases coming. Sponsors also keep the work independent: see the [support page on my portfolio](https://gravion-ux.github.io/portfolio/support.html) for other ways to contribute.
 Monthly tiers from $5, one-time tiers from $25 — the full tier list lives on the [Sponsors page](https://github.com/sponsors/gravion-ux).
 
 ⭐ [Sponsor the build on GitHub](https://github.com/sponsors/gravion-ux)
