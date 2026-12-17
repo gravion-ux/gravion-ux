@@ -8,7 +8,7 @@
 
 Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access control, business logic — and AI/LLM red teaming. Every finding is proved in the lab and reported responsibly, with proof.
 
-**Checkable results:** 11 vendor changelog credits naming Priyanshu Kumar Thakur for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--11-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 135 merged pull requests · 74 authored open-source repositories, all MIT licensed (counts verified live, 17 Dec 2026).
+**Checkable results:** 11 vendor changelog credits naming Priyanshu Kumar Thakur for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--11-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 135 merged pull requests · 66 authored open-source repositories, all MIT licensed (counts verified live, 17 Dec 2026).
 
 🌐 [Portfolio](https://gravion-ux.github.io/portfolio/) · 📄 [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) · 🛠️ [Fiverr](https://www.fiverr.com/ig_priyanshu) · ⭐ [GitHub Sponsors](https://github.com/sponsors/gravion-ux)
 
@@ -39,7 +39,7 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 | **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
 | **Proof** | 11 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 135 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
-| **Open source** | 82 public repositories (74 authored, all MIT licensed; 8 forks) · 8,077 measured tests (6 Dec 2026) · every flagship: CI green, demo output, one-command try |
+| **Open source** | 74 public repositories (66 authored, all MIT licensed; 8 forks) · 8,077 measured tests (6 Dec 2026) · every flagship: CI green, demo output, one-command try |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
 
 ## REPOSITORY GUIDE — WHAT TO LOOK AT FIRST
@@ -203,11 +203,11 @@ Responsible reporting       █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 82 | 74 | 11 | 135 |
+| 74 | 66 | 11 | 135 |
 | --- | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **AUTHORED, ALL MIT LICENSED** | **VENDOR CHANGELOG CREDITS** | **MERGED PULL REQUESTS** — Pull Shark Silver |
 
-82 public repositories: 74 authored (all MIT licensed) and 8 forks. 8,077 measured tests (6 Dec 2026). 9 Red Team Leaders certifications including CLLMSE. Repository, license and merged-pull-request counts verified live via the GitHub API on 17 Dec 2026.
+74 public repositories: 66 authored (all MIT licensed) and 8 forks. 8,077 measured tests (6 Dec 2026). 9 Red Team Leaders certifications including CLLMSE. Repository, license and merged-pull-request counts verified live via the GitHub API on 17 Dec 2026.
 
 **Machine-checkable status:** [PORTFOLIO_STATUS.md](PORTFOLIO_STATUS.md) lists every public repository with its status label, test evidence, CI state, latest release, license, and last push, generated from GitHub API data.
 
@@ -223,7 +223,7 @@ Responsible reporting       █████████████████�
 
 ## 04 / SUPPORT THE BUILD
 
-74 authored open-source repositories — all MIT licensed, flagships with measured test suites and green CI. If one saved you time in your own lab, a contribution keeps the suites green and the releases coming. Sponsors also keep the work independent: see the [support page on my portfolio](https://gravion-ux.github.io/portfolio/support.html) for other ways to contribute.
+66 authored open-source repositories — all MIT licensed, flagships with measured test suites and green CI. If one saved you time in your own lab, a contribution keeps the suites green and the releases coming. Sponsors also keep the work independent: see the [support page on my portfolio](https://gravion-ux.github.io/portfolio/support.html) for other ways to contribute.
 Monthly tiers from $5, one-time tiers from $25 — the full tier list lives on the [Sponsors page](https://github.com/sponsors/gravion-ux).
 
 ⭐ [Sponsor the build on GitHub](https://github.com/sponsors/gravion-ux)
