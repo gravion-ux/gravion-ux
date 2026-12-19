@@ -39,7 +39,7 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 | **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
 | **Proof** | 16 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 130 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
-| **Open source** | 77 public repositories (67 authored, all MIT licensed; 10 forks) · 8,077 measured tests (6 Dec 2026) · every flagship: CI green, demo output, one-command try |
+| **Open source** | 76 public repositories (67 authored, all MIT licensed; 9 forks) · 8,077 measured tests (6 Dec 2026) · every flagship: CI green, demo output, one-command try |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
 
 ## REPOSITORY GUIDE — WHAT TO LOOK AT FIRST
@@ -212,7 +212,7 @@ Responsible reporting       █████████████████�
 | --- | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **AUTHORED, ALL MIT LICENSED** | **VENDOR CHANGELOG CREDITS** | **MERGED PULL REQUESTS** — Pull Shark Silver |
 
-77 public repositories: 67 authored (all MIT licensed) and 10 forks. 8,077 measured tests (6 Dec 2026). 9 Red Team Leaders certifications including CLLMSE. Repository, license and merged-pull-request counts verified live via the GitHub API on 19 Dec 2026.
+76 public repositories: 67 authored (all MIT licensed) and 9 forks. 8,077 measured tests (6 Dec 2026). 9 Red Team Leaders certifications including CLLMSE. Repository, license and merged-pull-request counts verified live via the GitHub API on 19 Dec 2026.
 
 **Machine-checkable status:** [PORTFOLIO_STATUS.md](PORTFOLIO_STATUS.md) lists every public repository with its status label, test evidence, CI state, latest release, license, and last push, generated from GitHub API data.
 
