@@ -8,7 +8,7 @@
 
 Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access control, business logic — and AI/LLM red teaming. Every finding is proved in the lab and reported responsibly, with proof.
 
-**Checkable results:** 18 vendor changelog credits naming Priyanshu Kumar Thakur or his gravion-ux handle for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--18-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 143 merged pull requests · 68 authored open-source repositories, 67 of them MIT licensed (counts verified live, 20 Dec 2026).
+**Checkable results:** 18 vendor changelog credits naming Priyanshu Kumar Thakur or his gravion-ux handle for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--18-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 144 merged pull requests · 68 authored open-source repositories, 67 of them MIT licensed (counts verified live, 20 Dec 2026).
 
 🌐 [Portfolio](https://gravion-ux.github.io/portfolio/) · 📄 [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) · 🛠️ [Fiverr](https://www.fiverr.com/ig_priyanshu) · ⭐ [GitHub Sponsors](https://github.com/sponsors/gravion-ux)
 
@@ -38,8 +38,8 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 |---|---|
 | **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
-| **Proof** | 18 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 143 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
-| **Open source** | 79 public repositories (68 authored, 67 MIT licensed; 11 forks) · 8,086 measured tests across 64 projects (18 Dec 2026) · every flagship: CI green, demo output, one-command try |
+| **Proof** | 18 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 144 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
+| **Open source** | 81 public repositories (68 authored, 67 MIT licensed; 13 forks) · 8,086 measured tests across 64 projects (18 Dec 2026) · every flagship: CI green, demo output, one-command try |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
 
 ## REPOSITORY GUIDE — WHAT TO LOOK AT FIRST
@@ -157,7 +157,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 ## REAL WORK. REAL IMPACT.
 
-| 68 | 18 | 143 |
+| 68 | 18 | 144 |
 | --- | --- | --- |
 | **AUTHORED OPEN-SOURCE REPOSITORIES** — 67 MIT licensed | **VENDOR CHANGELOG CREDITS** — each linked below | **MERGED PULL REQUESTS** — Pull Shark Silver |
 - **Upstream contributor** — merged PRs into [xerj-org/xerj](https://github.com/xerj-org/xerj), open-source security tooling.
@@ -210,11 +210,11 @@ Responsible reporting       █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 79 | 68 | 18 | 143 |
+| 81 | 68 | 18 | 144 |
 | --- | --- | --- | --- |
 | **PUBLIC REPOSITORIES** | **AUTHORED (67 MIT LICENSED)** | **VENDOR CHANGELOG CREDITS** | **MERGED PULL REQUESTS** — Pull Shark Silver |
 
-79 public repositories: 68 authored (67 MIT licensed) and 11 forks. 8,086 measured tests across 64 projects (18 Dec 2026). 9 Red Team Leaders certifications including CLLMSE. Repository, license and merged-pull-request counts verified live via the GitHub API on 20 Dec 2026.
+81 public repositories: 68 authored (67 MIT licensed) and 13 forks. 8,086 measured tests across 64 projects (18 Dec 2026). 9 Red Team Leaders certifications including CLLMSE. Repository, license and merged-pull-request counts verified live via the GitHub API on 20 Dec 2026.
 
 **Machine-checkable status:** [PORTFOLIO_STATUS.md](PORTFOLIO_STATUS.md) lists every public repository with its status label, test evidence, CI state, latest release, license, and last push, generated from GitHub API data.
 
