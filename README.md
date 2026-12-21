@@ -18,6 +18,16 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 
 ---
 
+## FLAGSHIP THREE — START HERE
+
+The three builds hiring teams ask about first:
+
+- **[gravion-ai](https://github.com/gravion-ux/gravion-ai) — LLM gateway / platform.** One modular platform routing across 19 specialist models and 15 modules (chat, coder, cyber, retrieval, document-QA, agentic and more), bring-your-own-key or fully local, signed-licensing core, live demo.
+- **[agent-skills](https://github.com/gravion-ux/agent-skills) — retrieval pipeline.** Deterministic BM25 retrieval over 1,224 agent skills in 42 domains: weighted-field ranking, no network or model calls, same query always returns the same ranking — the retrieval half of RAG, built to be auditable.
+- **[gravionbot](https://github.com/gravion-ux/gravionbot) — agents you can trust.** Safety-first GitHub automation running across my own 68 repositories: two-pass PR review with file/line evidence, deterministic security scan, duplicate guards. 361 tests, benchmark precision/recall 1.0 on its fixture.
+
+---
+
 ## START HERE
 
 **What I do** — application security and LLM security: penetration testing, vulnerability research, and the open-source tools that come out of that work.
