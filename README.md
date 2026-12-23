@@ -14,6 +14,20 @@ Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access c
 
 > **Open to opportunities** — Penetration Tester / Application Security / Security Analyst roles (remote preferred, Delhi NCR) and freelance security-testing engagements: web, API, WordPress and AI-chatbot assessments. Reach me on [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) or via [Fiverr](https://www.fiverr.com/ig_priyanshu).
 
+## SECURITY REVIEW — WORK WITH ME
+
+Need a security review of your website, WordPress plugin, API or server? I test manually, verify every finding myself in a local lab, and report it privately with proof, impact and a clear fix — then retest after you patch. Testing only within an agreed, authorised scope; no automated attacks, no client data touched.
+
+| Engagement | Starting at | What you get |
+|---|---|---|
+| **Issue fix + retest** | $199 | One reported issue explained, fix guidance, and a retest once patched |
+| **Full security review** | $499 | Manual review of your site / plugin / API, prioritised findings with proof and fixes |
+| **Ongoing cover** | $299/month · $799/quarter · $2,499/year | Regular reviews, retests and a direct line when a security question comes up |
+
+Prices are a starting point and negotiable — tell me your scope and budget and I will quote honestly. Returning clients and referrals get preferential pricing.
+
+**Book a review:** [Fiverr — ig_priyanshu](https://www.fiverr.com/ig_priyanshu) (new account, growing it again from the start) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) · [Portfolio](https://gravion-ux.github.io/portfolio/)
+
 <img src="builder-pass-v2.png" alt="BUILDER PASS — Priyanshu Kumar Thakur, @gravion-ux, Security Researcher & Exploit Developer" width="100%"/>
 
 ---
