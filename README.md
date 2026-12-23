@@ -6,6 +6,8 @@
 
 **Application Security & LLM Security Researcher**
 
+**Robotics & AI Intern at World Trade Factory** (Dec 2026 – Present, remote) — software and simulation based robotics/AI research.
+
 Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access control, business logic — and AI/LLM red teaming. Every finding is proved in the lab and reported responsibly, with proof.
 
 **Checkable results:** 18 vendor changelog credits naming Priyanshu Kumar Thakur or his gravion-ux handle for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--18-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 172 merged pull requests · 68 authored open-source repositories, all 68 MIT licensed (counts verified live, 23 Dec 2026).
