@@ -28,6 +28,8 @@ Prices are a starting point and negotiable — tell me your scope and budget and
 
 **Book a review:** [Fiverr — ig_priyanshu](https://www.fiverr.com/ig_priyanshu) (new account, growing it again from the start) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) · [Portfolio](https://gravion-ux.github.io/portfolio/)
 
+**Worked with me?** [Leave a review](https://github.com/gravion-ux/gravion-ux/issues/6) — a short comment there helps others decide.
+
 <img src="builder-pass-v2.png" alt="BUILDER PASS — Priyanshu Kumar Thakur, @gravion-ux, Security Researcher & Exploit Developer" width="100%"/>
 
 ---
