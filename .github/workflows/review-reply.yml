@@ -1,0 +1,59 @@
+name: Review reply
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  issues: write
+
+jobs:
+  reply:
+    if: >-
+      github.event.issue.number == 6 &&
+      github.event.comment.user.login != 'gravion-ux' &&
+      github.event.comment.user.type != 'Bot'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Reply to the reviewer
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REVIEWER: ${{ github.event.comment.user.login }}
+          REVIEW_BODY: ${{ github.event.comment.body }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, os, subprocess
+
+          reviewer = os.environ["REVIEWER"]
+          body = (os.environ.get("REVIEW_BODY") or "").lower()
+
+          # Pick the reply that actually fits what they wrote.
+          if any(w in body for w in ("fix", "patched", "retest", "vulnerab", "disclosure", "security")):
+              lines = [
+                  f"Thank you, @{reviewer} — really appreciate you taking the time to write this. Getting the fix verified and retested properly matters as much to me as finding the issue in the first place, so it means a lot that you noticed.",
+                  f"@{reviewer}, thank you for the kind words. Responsible disclosure only works when both sides take it seriously, and you did — glad we could get it sorted together.",
+              ]
+          elif any(w in body for w in ("fast", "quick", "responsive", "communication", "professional")):
+              lines = [
+                  f"Thank you, @{reviewer}! Clear, quick communication is something I try hard to keep up on every engagement — glad it came through.",
+                  f"Really appreciate that, @{reviewer}. Keeping things moving and keeping you in the loop is half the job, in my view.",
+              ]
+          elif any(w in body for w in ("recommend", "hire", "work with", "again", "future")):
+              lines = [
+                  f"That means a lot, @{reviewer} — thank you. I would be glad to work together again whenever you need a second pair of eyes on security.",
+                  f"Thank you, @{reviewer}, truly. A recommendation like this is the best outcome I could ask for from the work.",
+              ]
+          else:
+              lines = [
+                  f"Thank you so much, @{reviewer} — I really appreciate you leaving this here. It genuinely helps others decide whether to work with me.",
+                  f"@{reviewer}, thank you for the review and for trusting me with the work. Means a lot.",
+                  f"Really grateful for this, @{reviewer}. Thank you for taking a minute to write it.",
+              ]
+
+          pick = int(hashlib.sha256((reviewer + body).encode()).hexdigest(), 16) % len(lines)
+          reply = lines[pick] + "\n\n— Priyanshu\n<!-- gravion-review-reply -->"
+          subprocess.run(
+              ["gh", "issue", "comment", "6", "--repo", "gravion-ux/gravion-ux", "--body", reply],
+              check=True,
+          )
+          PY
