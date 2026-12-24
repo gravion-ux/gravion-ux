@@ -10,7 +10,7 @@
 
 Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access control, business logic — and AI/LLM red teaming. Every finding is proved in the lab and reported responsibly, with proof.
 
-**Checkable results:** 18 vendor changelog credits naming Priyanshu Kumar Thakur or his gravion-ux handle for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--18-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 180 merged pull requests · 69 authored open-source repositories, 68 of them MIT licensed (counts verified live, 24 Dec 2026).
+**Checkable results:** 18 vendor changelog credits naming Priyanshu Kumar Thakur or his gravion-ux handle for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--18-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 181 merged pull requests · 69 authored open-source repositories, 68 of them MIT licensed (counts verified live, 24 Dec 2026).
 
 🌐 [Portfolio](https://gravion-ux.github.io/portfolio/) · 📄 [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) · 🛠️ [Fiverr](https://www.fiverr.com/ig_priyanshu) · ⭐ [GitHub Sponsors](https://github.com/sponsors/gravion-ux)
 
@@ -30,7 +30,7 @@ Prices are a starting point and negotiable — tell me your scope and budget and
 
 **Book a review:** [Fiverr — ig_priyanshu](https://www.fiverr.com/ig_priyanshu) (new account, growing it again from the start) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) · [Portfolio](https://gravion-ux.github.io/portfolio/)
 
-**Worked with me?** [Leave a review](https://github.com/gravion-ux/gravion-ux/issues/6) — a short comment there helps others decide.
+**Vendor reviews:** [4 public reviews on GitHub](https://github.com/gravion-ux/gravion-ux/issues/6) — [@derekashauer](https://github.com/derekashauer), [@markvirtue](https://github.com/markvirtue), [@quangduy90](https://github.com/quangduy90) and [@YMC-22](https://github.com/YMC-22) on clear reports, polite communication and thorough retests. **Worked with me?** [Leave a review](https://github.com/gravion-ux/gravion-ux/issues/6) — a short comment there helps others decide.
 
 <img src="builder-pass-v2.png" alt="BUILDER PASS — Priyanshu Kumar Thakur, @gravion-ux, Security Researcher & Exploit Developer" width="100%"/>
 
@@ -66,7 +66,7 @@ The three builds hiring teams ask about first:
 |---|---|
 | **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
-| **Proof** | 18 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 180 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
+| **Proof** | 18 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 181 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
 | **Testing** | 15,500+ web applications reviewed · 23,700+ WordPress plugin versions tested in local labs · 110+ verified vulnerability findings, lab-reproduced (registries recomputed 21 Dec 2026) · PortSwigger Web Security Academy: 66 of 279 labs solved (23%, dashboard verified 21 Dec 2026), XSS (30/30), CSRF (11/11) and Clickjacking (5/5) tracks complete; BSCP exam candidate |
 | **Open source** | 69 authored repositories (68 MIT licensed; contribution forks excluded from the count) · 8,086 measured tests across 64 projects (18 Dec 2026) · every flagship: CI green, demo output, one-command try |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
@@ -186,7 +186,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 ## REAL WORK. REAL IMPACT.
 
-| 69 | 18 | 180 |
+| 69 | 18 | 181 |
 | --- | --- | --- |
 | **AUTHORED OPEN-SOURCE REPOSITORIES** — 68 MIT licensed | **VENDOR CHANGELOG CREDITS** — each linked below | **MERGED PULL REQUESTS** — Pull Shark Silver |
 - **Upstream contributor** — merged PRs into [xerj-org/xerj](https://github.com/xerj-org/xerj), open-source security tooling.
@@ -239,7 +239,7 @@ Responsible reporting       █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 69 | 18 | 180 | 67 |
+| 69 | 18 | 181 | 67 |
 | --- | --- | --- | --- |
 | **AUTHORED REPOSITORIES (68 MIT LICENSED)** | **VENDOR CHANGELOG CREDITS** | **MERGED PULL REQUESTS** — Pull Shark Silver | **OPEN-SOURCE PROJECTS** |
 
