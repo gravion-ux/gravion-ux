@@ -10,7 +10,7 @@
 
 Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access control, business logic — and AI/LLM red teaming. Every finding is proved in the lab and reported responsibly, with proof.
 
-**Checkable results:** 18 vendor changelog credits naming Priyanshu Kumar Thakur or his gravion-ux handle for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--18-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 192 merged pull requests · 69 authored open-source repositories, 68 of them MIT licensed (counts verified live, 25 Dec 2026).
+**Checkable results:** 18 vendor changelog credits naming Priyanshu Kumar Thakur or his gravion-ux handle for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--18-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 203 merged pull requests · 69 authored open-source repositories, 68 of them MIT licensed (counts verified live, 26 Dec 2026).
 
 🌐 [Portfolio](https://gravion-ux.github.io/portfolio/) · 📄 [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) · 🛠️ [Fiverr](https://www.fiverr.com/ig_priyanshu) · ⭐ [GitHub Sponsors](https://github.com/sponsors/gravion-ux)
 
@@ -66,7 +66,7 @@ The three builds hiring teams ask about first:
 |---|---|
 | **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
-| **Proof** | 18 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 192 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
+| **Proof** | 18 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 203 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
 | **Testing** | 15,500+ web applications reviewed · 23,700+ WordPress plugin versions tested in local labs · 110+ verified vulnerability findings, lab-reproduced (registries recomputed 21 Dec 2026) · PortSwigger Web Security Academy: 66 of 279 labs solved (23%, dashboard verified 21 Dec 2026), XSS (30/30), CSRF (11/11) and Clickjacking (5/5) tracks complete; BSCP exam candidate |
 | **Open source** | 69 authored repositories (68 MIT licensed; contribution forks excluded from the count) · 8,086 measured tests across 64 projects (18 Dec 2026) · every flagship: CI green, demo output, one-command try |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
@@ -186,7 +186,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 ## REAL WORK. REAL IMPACT.
 
-| 69 | 18 | 192 |
+| 69 | 18 | 203 |
 | --- | --- | --- |
 | **AUTHORED OPEN-SOURCE REPOSITORIES** — 68 MIT licensed | **VENDOR CHANGELOG CREDITS** — each linked below | **MERGED PULL REQUESTS** — Pull Shark Silver |
 - **Upstream contributor** — merged PRs into [xerj-org/xerj](https://github.com/xerj-org/xerj), open-source security tooling.
@@ -239,11 +239,11 @@ Responsible reporting       █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 69 | 18 | 192 | 67 |
+| 69 | 18 | 203 | 67 |
 | --- | --- | --- | --- |
 | **AUTHORED REPOSITORIES (68 MIT LICENSED)** | **VENDOR CHANGELOG CREDITS** | **MERGED PULL REQUESTS** — Pull Shark Silver | **OPEN-SOURCE PROJECTS** |
 
-69 authored repositories, 68 of them MIT licensed (contribution forks excluded from the count). 8,086 measured tests across 64 projects (18 Dec 2026). 9 Red Team Leaders certifications including CLLMSE. Repository, license and merged-pull-request counts verified live via the GitHub API on 25 Dec 2026.
+69 authored repositories, 68 of them MIT licensed (contribution forks excluded from the count). 8,086 measured tests across 64 projects (18 Dec 2026). 9 Red Team Leaders certifications including CLLMSE. Repository, license and merged-pull-request counts verified live via the GitHub API on 26 Dec 2026.
 
 **Machine-checkable status:** [PORTFOLIO_STATUS.md](PORTFOLIO_STATUS.md) lists every public repository with its status label, test evidence, CI state, latest release, license, and last push, generated from GitHub API data.
 
