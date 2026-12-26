@@ -8,7 +8,7 @@
 
 **Robotics & AI Intern at World Trade Factory** (Dec 2026 – Present, remote) — software and simulation based robotics/AI research.
 
-Bug bounty hunter working web, API and WordPress flaws — IDOR, broken access control, business logic — and AI/LLM red teaming. Every finding is proved in the lab and reported responsibly, with proof.
+Priyanshu Kumar Thakur (Gravion), ethical hacker and bug bounty hunter in Delhi, working web, API and WordPress flaws — IDOR, broken access control, business logic — and AI/LLM red teaming. Every finding is proved in the lab and reported responsibly, with proof.
 
 Also known as **Gravion** and, in music, **OG Thakur** — cybersecurity engineer by profession, music composer and rapper by craft. Instagram [@_ogthakur](https://www.instagram.com/_ogthakur) · YouTube [@gravion_ux](https://www.youtube.com/@gravion_ux)
 **Checkable results:** 18 vendor changelog credits naming Priyanshu Kumar Thakur or his gravion-ux handle for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--18-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 204 merged pull requests · 69 authored open-source repositories, 68 of them MIT licensed (counts verified live, 26 Dec 2026).
