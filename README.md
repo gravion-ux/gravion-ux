@@ -4,7 +4,7 @@
 
 ### PRIYANSHU KUMAR THAKUR
 
-**Application Security & LLM Security Researcher**
+**Cybersecurity Engineer & Ethical Hacker — Application Security & LLM Security Researcher, Delhi NCR, India**
 
 **Robotics & AI Intern at World Trade Factory** (Dec 2026 – Present, remote) — software and simulation based robotics/AI research.
 
