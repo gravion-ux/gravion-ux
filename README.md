@@ -9,7 +9,7 @@
 **Cybersecurity Analyst at azmth Labs** (joining January 2027, remote) · **Robotics & AI Intern at World Trade Factory** (Dec 2026 – Present, remote) — software and simulation based robotics/AI research.
 
 I am Priyanshu Kumar Thakur (gravion-ux), a cybersecurity researcher and ethical hacker based in Delhi NCR, India. I hunt web, API and WordPress flaws — IDOR, broken access control, business logic — and do AI/LLM red teaming. Every finding is proved in my local lab and reported responsibly, with proof. I build **Gravion AI**, an open-source modular AI platform, alongside my security tools. Outside security, I compose and perform music as OG Thakur. Instagram [@_ogthakur](https://www.instagram.com/_ogthakur) · YouTube [@gravion_ux](https://www.youtube.com/@gravion_ux)
-**Checkable results:** 19 vendor changelog credits naming Priyanshu Kumar Thakur or his gravion-ux handle for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--19-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 235 merged pull requests · 69 authored open-source repositories, 68 of them MIT licensed (counts verified live, 29 Dec 2026).
+**Checkable results:** 19 vendor changelog credits naming Priyanshu Kumar Thakur or his gravion-ux handle for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--19-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 244 merged pull requests · 69 authored open-source repositories, 68 of them MIT licensed (counts verified live, 30 Dec 2026).
 
 🌐 [Portfolio](https://gravion-ux.github.io/portfolio/) · 📄 [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) · 🛠️ [Fiverr](https://www.fiverr.com/ig_priyanshu) · ⭐ [GitHub Sponsors](https://github.com/sponsors/gravion-ux)
 
@@ -65,7 +65,7 @@ The three builds hiring teams ask about first:
 |---|---|
 | **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
-| **Proof** | 19 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 235 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
+| **Proof** | 19 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 244 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
 | **Testing** | 20,200+ web applications reviewed · 32,300+ WordPress plugin versions tested in local labs · 110+ verified vulnerability findings, lab-reproduced (registries recomputed 28 Dec 2026) · PortSwigger Web Security Academy: 66 of 279 labs solved (23%, dashboard verified 21 Dec 2026), XSS (30/30), CSRF (11/11) and Clickjacking (5/5) tracks complete; BSCP exam candidate |
 | **Open source** | 69 authored repositories (68 MIT licensed; contribution forks excluded from the count) · 8,086 measured tests across 64 projects (18 Dec 2026) · every flagship: CI green, demo output, one-command try |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
@@ -185,7 +185,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 
 ## REAL WORK. REAL IMPACT.
 
-| 69 | 19 | 235 |
+| 69 | 19 | 244 |
 | --- | --- | --- |
 | **AUTHORED OPEN-SOURCE REPOSITORIES** — 68 MIT licensed | **VENDOR CHANGELOG CREDITS** — each linked below | **MERGED PULL REQUESTS** — Pull Shark Silver |
 - **Upstream contributor** — merged PRs into [xerj-org/xerj](https://github.com/xerj-org/xerj), open-source security tooling.
@@ -239,11 +239,11 @@ Responsible reporting       █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 69 | 19 | 235 | 67 |
+| 69 | 19 | 244 | 67 |
 | --- | --- | --- | --- |
 | **AUTHORED REPOSITORIES (68 MIT LICENSED)** | **VENDOR CHANGELOG CREDITS** | **MERGED PULL REQUESTS** — Pull Shark Silver | **OPEN-SOURCE PROJECTS** |
 
-69 authored repositories, 68 of them MIT licensed (contribution forks excluded from the count). 8,086 measured tests across 64 projects (18 Dec 2026). 9 Red Team Leaders certifications including CLLMSE. Repository, license and merged-pull-request counts verified live via the GitHub API on 29 Dec 2026.
+69 authored repositories, 68 of them MIT licensed (contribution forks excluded from the count). 8,086 measured tests across 64 projects (18 Dec 2026). 9 Red Team Leaders certifications including CLLMSE. Repository, license and merged-pull-request counts verified live via the GitHub API on 30 Dec 2026.
 
 **Machine-checkable status:** [PORTFOLIO_STATUS.md](PORTFOLIO_STATUS.md) lists every public repository with its status label, test evidence, CI state, latest release, license, and last push, generated from GitHub API data.
 
