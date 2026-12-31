@@ -6,7 +6,7 @@
 
 **Cybersecurity Engineer & Ethical Hacker — Application Security & LLM Security Researcher, Delhi NCR, India**
 
-**Cybersecurity Analyst at azmth Labs** (joining January 2027, remote) · **Robotics & AI Intern at World Trade Factory** (Dec 2026 – Present, remote) — software and simulation based robotics/AI research.
+**Cybersecurity Analyst at azmth Labs** (joining January 2027, remote).
 
 I am Priyanshu Kumar Thakur (gravion-ux), a cybersecurity researcher and ethical hacker based in Delhi NCR, India. I hunt web, API and WordPress flaws — IDOR, broken access control, business logic — and do AI/LLM red teaming. Every finding is proved in my local lab and reported responsibly, with proof. I build **Gravion AI**, an open-source modular AI platform, alongside my security tools. Outside security, I compose and perform music as OG Thakur. Instagram [@_ogthakur](https://www.instagram.com/_ogthakur) · YouTube [@gravion_ux](https://www.youtube.com/@gravion_ux)
 **Checkable results:** 20 vendor changelog credits naming Priyanshu Kumar Thakur or his gravion-ux handle for responsibly disclosed vulnerabilities (each linked in [Vendor credits](#vendor-credits--20-changelog-credits) below) · an upstream fix merged into [xerj-org/xerj#2872](https://github.com/xerj-org/xerj/pull/2872) · 257 merged pull requests · 69 authored open-source repositories, 68 of them MIT licensed (counts verified live, 31 Dec 2026).
