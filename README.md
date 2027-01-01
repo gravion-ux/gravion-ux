@@ -27,7 +27,7 @@ Need a security review of your website, WordPress plugin, API or server? I test 
 
 Prices are a starting point and negotiable — tell me your scope and budget and I will quote honestly. Returning clients and referrals get preferential pricing.
 
-**Book a review:** [Fiverr — ig_priyanshu](https://www.fiverr.com/ig_priyanshu) (new account, growing it again from the start) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) · [Portfolio](https://gravion-ux.github.io/portfolio/)
+**Book a review:** [Fiverr — ig_priyanshu](https://www.fiverr.com/ig_priyanshu) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) · [Portfolio](https://gravion-ux.github.io/portfolio/)
 
 **Vendor reviews:** [9 public reviews on GitHub](https://github.com/gravion-ux/gravion-ux/issues/6) — [@derekashauer](https://github.com/derekashauer), [@markvirtue](https://github.com/markvirtue), [@quangduy90](https://github.com/quangduy90), [@YMC-22](https://github.com/YMC-22), [@viktor-franz](https://github.com/viktor-franz), [@wdjina](https://github.com/wdjina), [@manchumahara](https://github.com/manchumahara), [@marekekes](https://github.com/marekekes) and [@ilGhera](https://github.com/ilGhera) on clear reports, polite communication and thorough retests. **Worked with me?** [Leave a review](https://github.com/gravion-ux/gravion-ux/issues/6) — a short comment there helps others decide.
 
@@ -57,7 +57,7 @@ The three builds hiring teams ask about first:
 **Three doors in:**
 - **Security tools** — the flagship builds below, led by [kerberos-delegation-chain-analyzer](https://github.com/gravion-ux/kerberos-delegation-chain-analyzer): kerberos-delegation-chain-analyzer, iamosiac, llm-redteam-kit, mcp-shield, jwt-auditor, wp-cve-hunter, gravion-ai
 - **Research** — [security-research](https://github.com/gravion-ux/security-research): sanitised disclosure write-ups
-- **Apps** — [catalog-forge](https://github.com/gravion-ux/catalog-forge) (shop catalog crawler and storefront) · [vocals](https://github.com/gravion-ux/vocals) (browser voice and song studio) · [localshare](https://github.com/gravion-ux/localshare) (local dev server sharing) — each with tests and CI
+- **Apps** — [catalog-forge](https://github.com/gravion-ux/catalog-forge) (shop catalog crawler and storefront) · [localshare](https://github.com/gravion-ux/localshare) (local dev server sharing) — each with tests and CI
 
 ## FOR RECRUITERS — 30-SECOND SCAN
 
@@ -66,8 +66,8 @@ The three builds hiring teams ask about first:
 | **Role** | Application Security / LLM Security Researcher — Penetration Tester, Security Analyst |
 | **Domains** | Web & API security, WordPress, IDOR/broken access control, business logic, LLM red teaming |
 | **Proof** | 20 vendor changelog credits (linked below) · upstream fix merged in xerj (#2872) · 274 merged pull requests · 9 Red Team Leaders certifications incl. CLLMSE |
-| **Testing** | 20,200+ web applications reviewed · 32,300+ WordPress plugin versions tested in local labs · 110+ verified vulnerability findings, lab-reproduced (registries recomputed 28 Dec 2026) · PortSwigger Web Security Academy: 66 of 279 labs solved (23%, dashboard verified 21 Dec 2026), XSS (30/30), CSRF (11/11) and Clickjacking (5/5) tracks complete; BSCP exam candidate |
-| **Open source** | 69 authored repositories (68 MIT licensed; contribution forks excluded from the count) · 8,086 measured tests across 64 projects (18 Dec 2026) · every flagship: CI green, demo output, one-command try |
+| **Testing** | 20 vendor changelog credits, each lab-verified and dedupe-checked before disclosure · PortSwigger Web Security Academy: 66 of 279 labs solved (23%, dashboard verified 21 Dec 2026), XSS (30/30), CSRF (11/11) and Clickjacking (5/5) tracks complete; BSCP exam candidate |
+| **Open source** | 69 authored repositories (68 MIT licensed; contribution forks excluded from the count) · every flagship: CI green, demo output, one-command try |
 | **Links** | [Portfolio](https://gravion-ux.github.io/portfolio/) · [Resume (PDF)](https://github.com/gravion-ux/gravion-ux/blob/main/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) |
 
 ## REPOSITORY GUIDE — WHAT TO LOOK AT FIRST
@@ -102,37 +102,15 @@ scope → read → test → report
 - Auth bypass
 - Payment & checkout flaws
 
-### 02 / LIFE OUTSIDE THE COMMIT
-
-<img src="portrait-life-v2.jpg" alt="Priyanshu Kumar Thakur" width="90"/>
-
-1. **AI cinematic video tutorials** — voiceover-driven tutorials; every tool taught step by step.
-2. **Building GRAVION AI** — a modular AI platform startups build on, made piece by piece.
-3. **Building security tools** — open-source tools and a portfolio the community can actually use.
-
-**BELIEF** — Proof, not promises: if it isn't reproduced and measured, it isn't claimed.
-
 ---
 
 <img src="banner-strip.svg" alt="PROOF, NOT PROMISES." width="100%"/>
 
 ---
 
-## 03 / MY ONLINE ROOM
+## 03 / STACK
 
-<img src="orbit-diagram.png" alt="Tech orbit — WordPress, Bug Bounty, Python, Linux, AI Security, Burp Suite" width="100%"/>
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-0A0E1A?style=for-the-badge&logo=python&logoColor=3776AB) ![PHP](https://img.shields.io/badge/PHP-0A0E1A?style=for-the-badge&logo=php&logoColor=777BB4) ![JavaScript](https://img.shields.io/badge/JavaScript-0A0E1A?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-0A0E1A?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0A0E1A?style=for-the-badge&logo=css3&logoColor=1572B6)
-
-**Frontend & Runtime**
-
-![WordPress](https://img.shields.io/badge/WordPress-0A0E1A?style=for-the-badge&logo=wordpress&logoColor=21759B) ![Linux](https://img.shields.io/badge/Linux-0A0E1A?style=for-the-badge&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-0A0E1A?style=for-the-badge&logo=git&logoColor=F05032) ![Terminal](https://img.shields.io/badge/Terminal-0A0E1A?style=for-the-badge&logo=gnometerminal&logoColor=FFFFFF)
-
-**Backend, Cloud & AI**
-
-![MySQL](https://img.shields.io/badge/MySQL-0A0E1A?style=for-the-badge&logo=mysql&logoColor=4479A1) ![WP-CLI](https://img.shields.io/badge/WP--CLI-0A0E1A?style=for-the-badge&logoColor=2EE6A8) ![GitHub](https://img.shields.io/badge/GitHub-0A0E1A?style=for-the-badge&logo=github&logoColor=FFFFFF) ![AI Tools](https://img.shields.io/badge/AI_Tools-0A0E1A?style=for-the-badge&logoColor=2EE6A8)
+Python · PHP · JavaScript · WordPress · WP-CLI · Linux · MySQL · Git — security automation and CI-tested tooling.
 
 ---
 
@@ -189,7 +167,7 @@ Short version of four pieces of work — the problem, what I did, and the outcom
 | --- | --- | --- |
 | **AUTHORED OPEN-SOURCE REPOSITORIES** — 68 MIT licensed | **VENDOR CHANGELOG CREDITS** — each linked below | **MERGED PULL REQUESTS** — Pull Shark Silver |
 - **Upstream contributor** — merged PRs into [xerj-org/xerj](https://github.com/xerj-org/xerj), open-source security tooling.
-- **Certifications** — 9 Red Team Leaders certifications including CLLMSE, covering CCPP · CCEP · CHTAP · CRTOM · CTIGA programme areas.
+- **Certifications** — 9 Red Team Leaders certifications: CLLMSE · CLLMSP · CRTOM · CTIGA · CNSF · COWA · CCPP · CCEP · CHTAP.
 ### Vendor credits — 20 changelog credits
 
 Each credit below names Priyanshu Kumar Thakur or his gravion-ux handle in the vendor's own changelog or release notes — click and check:
@@ -215,7 +193,6 @@ Each credit below names Priyanshu Kumar Thakur or his gravion-ux handle in the v
 19. [Customer Reviews for WooCommerce 5.134.0 (CusRev)](https://wordpress.org/plugins/customer-reviews-woocommerce/#developers) — role-restricted coupon bypass, private product review disclosure, pending Q&A disclosure and rating clamp fixed with credit, 26 Dec 2026
 20. [ilGhera Support System for WooCommerce 1.3.14](https://wordpress.org/plugins/wc-support-system/#developers) — ticket reply/closing/status access-control issue fixed with credit, 17 Dec 2026
 
-- **Bug bounty researcher** — WordPress ecosystem; every finding lab-verified and deduped before it is reported. The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its [1.19.9 changelog](https://wordpress.org/plugins/booking-activities/#developers) for a security fix released on 27 Nov 2026, and BA Book Everything credited Priyanshu Kumar Thakur by name in its [1.8.39 changelog](https://wordpress.org/plugins/ba-book-everything/#developers) for a reported security issue that allowed manual order confirmation to be skipped for orders with zero amount. WebToffee credited Priyanshu Kumar Thakur by name for two reported security issues fixed in [WP Migration Duplicator 1.6.3](https://wordpress.org/plugins/wp-migration-duplicator/#developers), [XLTab](https://wordpress.org/plugins/xl-tab/#developers) confirmed and fixed a reported security issue with credit to Priyanshu Kumar Thakur, and Realtyna confirmed and fixed a reported IDOR issue in [WPL Real Estate Listing 5.6.2](https://wordpress.org/plugins/real-estate-listing-realtyna-wpl/#developers) and paid a $20 reward for the responsible disclosure. ElementsKit credited Priyanshu Kumar Thakur by name in its [4.5.0 changelog](https://wordpress.org/plugins/elementskit-lite/#developers) for a reported Mega Menu content-disclosure security issue fixed on 13 Dec 2026. WPFactory credited Priyanshu Kumar Thakur by name in the [Amount Left for Free Shipping for WooCommerce 3.0.2 changelog](https://wordpress.org/plugins/amount-left-free-shipping-woocommerce/#developers) for the responsible security disclosure behind the live-refresh request-validation fix released on 15 Dec 2026. WP Sunshine credited Priyanshu Kumar Thakur by name in the [Confetti 2.0.4 changelog](https://wordpress.org/plugins/confetti/#developers) for a reported missing-authorization/CSRF security issue fixed in Dec 2026. WPClever credited Priyanshu Kumar Thakur by name in the [WPC Smart Wishlist 6.3.1 changelog](https://wordpress.org/plugins/woo-smart-wishlist/#developers) for the reported unauthenticated legacy guest wishlist takeover issue fixed on 16 Dec 2026. YayCommerce credited Priyanshu Kumar Thakur in the [cf7-multi-step 2.9.3 changelog](https://wordpress.org/plugins/cf7-multi-step/#developers) for responsibly reporting the security issue that allowed changing or deleting other visitors' saved steps. i13 Web Solution credited Priyanshu Kumar Thakur by name in the [Mass Email To Users 1.2.1 changelog](https://wordpress.org/plugins/mass-email-to-users/#developers) for a reported security issue. Iptanus credited Priyanshu Kumar Thakur by name in the [File Upload 5.3.6 changelog](https://wordpress.org/plugins/wp-file-upload/#developers) for a reported security issue where the upload notification email exposed FTP credentials in the file path. WPRio credited Priyanshu Kumar Thakur by name in the [RioVizual 3.1.1 changelog](https://wordpress.org/plugins/riovizual/#developers) for a reported authenticated (Contributor+) stored SSRF issue via the admin preview. SureMembers credited Priyanshu Kumar Thakur by name in the [1.4.6 changelog](https://wordpress.org/plugins/suremembers-core/#developers) for a reported security issue fixed on 18 Dec 2026. WPS Bidouille credited Priyanshu Kumar Thakur by name in the [1.33.7 changelog](https://wordpress.org/plugins/wps-bidouille/#developers) for a reported missing-authorization/CSRF security issue fixed on 18 Dec 2026. ACF: Better Search credited Priyanshu Kumar Thakur by name in its [4.5.2 changelog](https://wordpress.org/plugins/acf-better-search/) for a reported missing-authorization issue in the AJAX handlers used for dismissing admin notices, fixed on 18 Dec 2026. Advanced Form Integration credited Priyanshu Kumar Thakur by name in its [2.13.3 changelog](https://wordpress.org/plugins/advanced-form-integration/#developers) for a reported author-impersonation issue in the Create New Post action, fixed on 19 Dec 2026. WP Dashboard Notes credited gravion-ux in its [1.0.15 changelog](https://wordpress.org/plugins/wp-dashboard-notes/#developers) for a reported incorrect anchor-encoding issue in the 'Open link' popup, fixed on 18 Dec 2026. CusRev credited Priyanshu Kumar Thakur by name in the [Customer Reviews for WooCommerce 5.134.0 changelog](https://wordpress.org/plugins/customer-reviews-woocommerce/#developers) for reported security issues — a role-restricted coupon bypass, private product review disclosure, pending Q&A disclosure and rating clamp — fixed on 26 Dec 2026. ilGhera credited Priyanshu Kumar Thakur by name in the [Support System for WooCommerce 1.3.14 changelog](https://wordpress.org/plugins/wc-support-system/#developers) for a reported ticket access-control issue fixed on 17 Dec 2026.
 - **Bug bounty platforms** — Patchstack (rank #305, 3.71 XP, read 1 Jan 2027), Events Manager Security Hunt (rank #13, 2 points, 1 confirmed Medium finding, read 30 Nov 2026), YesWeHack (99 points, rank 9834, read 1 Jan 2027), plus HackerOne and Intigriti profiles. Leaderboard positions move, so every figure is published with the date it was read.
 
 **Evidence you can re-run:**
@@ -240,21 +217,9 @@ Responsible reporting       █████████████████�
 
 ## GITHUB AT A GLANCE
 
-| 69 | 20 | 274 | 69 |
-| --- | --- | --- | --- |
-| **AUTHORED REPOSITORIES (68 MIT LICENSED)** | **VENDOR CHANGELOG CREDITS** | **MERGED PULL REQUESTS** — Pull Shark Silver | **OPEN-SOURCE PROJECTS** |
-
-69 authored repositories, 68 of them MIT licensed (contribution forks excluded from the count). 8,086 measured tests across 64 projects (18 Dec 2026). 9 Red Team Leaders certifications including CLLMSE. Repository, license and merged-pull-request counts verified live via the GitHub API on 1 Jan 2027.
+69 authored repositories, 68 of them MIT licensed (contribution forks excluded from the count). 20 vendor changelog credits, 9 public vendor reviews, 274 merged pull requests (138 external). 9 Red Team Leaders certifications including CLLMSE. Counts verified live via the GitHub API on 1 Jan 2027.
 
 **Machine-checkable status:** [PORTFOLIO_STATUS.md](PORTFOLIO_STATUS.md) lists every public repository with its status label, test evidence, CI state, latest release, license, and last push, generated from GitHub API data.
-
-<img src="https://github-readme-stats.vercel.app/api?username=gravion-ux&show_icons=true&bg_color=0A0E1A&title_color=F85149&text_color=C9D1D9&icon_color=F85149&ring_color=F85149&border_color=30363D" alt="GitHub stats for @gravion-ux"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gravion-ux&layout=compact&bg_color=0A0E1A&title_color=F85149&text_color=C9D1D9&border_color=30363D" alt="Top languages for @gravion-ux"/>
-
-<img src="https://streak-stats.demolab.com/?user=gravion-ux&background=0A0E1A&stroke=30363D&ring=F85149&fire=F85149&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F85149&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak stats for @gravion-ux"/>
-
-<img src="https://raw.githubusercontent.com/gravion-ux/gravion-ux/output/github-contribution-grid-snake-dark.svg" alt="contribution snake"/>
 
 ---
 
@@ -265,11 +230,6 @@ Monthly tiers from $5, one-time tiers from $25 — the full tier list lives on t
 
 ⭐ [Sponsor the build on GitHub](https://github.com/sponsors/gravion-ux)
 
-### Supporters
-
-Contributions are credited here by name. The list is empty until the first sponsorship lands, and it grows from there.
-
-Name placement starts at the $5 a month Supporter tier — and every monthly tier above it — or the $25 one-time Backer tier for the Supporters section of this README, and at the $25 a month Sponsor tier or the $50 one-time Sponsor tier for the sponsor sections of the flagship repository READMEs.
 
 ---
 
