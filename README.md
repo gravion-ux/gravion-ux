@@ -225,7 +225,7 @@ Responsible reporting       █████████████████�
 
 ## 04 / SUPPORT THE BUILD
 
-69 authored open-source repositories — 68 MIT licensed, flagships with measured test suites and green CI. If one saved you time in your own lab, a contribution keeps the suites green and the releases coming. Sponsors also keep the work independent: see the [support page on my portfolio](https://gravion-ux.github.io/portfolio/support.html) for other ways to contribute.
+69 authored open-source repositories — 68 MIT licensed, flagships with measured test suites and green CI. If one saved you time in your own lab, a contribution keeps the suites green and the releases coming. Sponsors also keep the work independent.
 Monthly tiers from $5, one-time tiers from $25 — the full tier list lives on the [Sponsors page](https://github.com/sponsors/gravion-ux).
 
 ⭐ [Sponsor the build on GitHub](https://github.com/sponsors/gravion-ux)
